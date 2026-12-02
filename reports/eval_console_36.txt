@@ -1,0 +1,114 @@
+/Users/24m1518ganesh/Downloads/kyc-aml-rag/src/kyc_rag/schemas.py:334: UserWarning: `_null_to_empty` overrides an existing Pydantic `@field_validator` decorator
+  def _null_to_empty(cls, v: Any) -> str:
+/Users/24m1518ganesh/Downloads/kyc-aml-rag/src/kyc_rag/schemas.py:342: UserWarning: `_null_to_empty` overrides an existing Pydantic `@field_validator` decorator
+  def _null_to_empty(cls, v: Any) -> str:
+/Users/24m1518ganesh/Downloads/kyc-aml-rag/src/kyc_rag/schemas.py:350: UserWarning: `_null_to_empty` overrides an existing Pydantic `@field_validator` decorator
+  def _null_to_empty(cls, v: Any) -> str:
+/Users/24m1518ganesh/Downloads/kyc-aml-rag/src/kyc_rag/schemas.py:358: UserWarning: `_null_to_empty` overrides an existing Pydantic `@field_validator` decorator
+  def _null_to_empty(cls, v: Any) -> str:
+/Users/24m1518ganesh/Downloads/kyc-aml-rag/src/kyc_rag/schemas.py:366: UserWarning: `_null_to_empty` overrides an existing Pydantic `@field_validator` decorator
+  def _null_to_empty(cls, v: Any) -> str:
+2026-08-29 14:41:03 | INFO    | kyc_rag.evaluation.harness | Loaded golden set: 25 questions from /Users/24m1518ganesh/Downloads/kyc-aml-rag/data/golden/golden_set.json
+2026-08-29 14:41:03 | INFO    | kyc_rag.retrieval.vector_store | Vector index loaded: 210 vectors from /Users/24m1518ganesh/Downloads/kyc-aml-rag/data/index
+2026-08-29 14:41:03 | INFO    | kyc_rag.retrieval.bm25 | BM25 index loaded: 210 documents
+2026-08-29 14:41:03 | INFO    | kyc_rag.evaluation.harness | [1/25] G-01: What is the reporting timeline for filing a suspicious transaction rep
+2026-08-29 14:41:05 | INFO    | kyc_rag.ingest.embedder | Loading embedding model BAAI/bge-small-en-v1.5 on device=mps
+/Users/24m1518ganesh/Downloads/kyc-aml-rag/src/kyc_rag/ingest/embedder.py:55: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self._dimension = int(self._model.get_sentence_embedding_dimension())
+2026-08-29 14:41:11 | INFO    | kyc_rag.ingest.embedder | Embedding dimension = 384
+2026-08-29 14:41:11 | INFO    | kyc_rag.retrieval.reranker | Loading cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2 on device=mps
+/Users/24m1518ganesh/Downloads/kyc-aml-rag/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py:47: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  from google.generativeai.caching import CachedContent  # type: ignore[import]
+2026-08-29 14:41:20 | INFO    | kyc_rag.generation.llm | Initialising Gemini model gemini-3.6-flash
+2026-08-29 14:41:33 | INFO    | kyc_rag.evaluation.harness | [2/25] G-02: What enhanced due diligence applies to a politically exposed person?
+2026-08-29 14:41:45 | INFO    | kyc_rag.evaluation.harness | [3/25] G-03: What is the beneficial ownership threshold for identifying a beneficia
+2026-08-29 14:41:54 | INFO    | kyc_rag.evaluation.harness | [4/25] G-04: At what value must a cash transaction report be filed for a single cas
+2026-08-29 14:42:02 | INFO    | kyc_rag.evaluation.harness | [5/25] G-05: How long must customer due diligence records be retained?
+2026-08-29 14:42:13 | INFO    | kyc_rag.evaluation.harness | [6/25] G-06: What is the default fuzzy matching threshold for sanctions name screen
+2026-08-29 14:42:27 | INFO    | kyc_rag.evaluation.harness | [7/25] G-07: How quickly must funds be frozen after a confirmed sanctions match, an
+2026-08-29 14:42:36 | INFO    | kyc_rag.evaluation.harness | [8/25] G-08: How often must customer due diligence information be refreshed for hig
+2026-08-29 14:42:47 | INFO    | kyc_rag.evaluation.harness | [9/25] G-09: What are the red flags indicating structuring of cash deposits?
+2026-08-29 14:43:01 | INFO    | kyc_rag.evaluation.harness | [10/25] G-10: Within how many business days must an analyst escalate a suspicion to 
+2026-08-29 14:43:40 | INFO    | kyc_rag.evaluation.harness | [11/25] G-11: What aggregate transaction value triggers enhanced due diligence under
+2026-08-29 14:43:48 | INFO    | kyc_rag.evaluation.harness | [12/25] G-12: What is the ownership aggregation rule for entities owned by designate
+2026-08-29 14:43:56 | INFO    | kyc_rag.evaluation.harness | [13/25] G-13: What is the deadline for dispositioning a transaction monitoring alert
+2026-08-29 14:44:09 | INFO    | kyc_rag.evaluation.harness | [14/25] G-14: When may simplified due diligence be applied and what can it never omi
+2026-08-29 14:44:21 | INFO    | kyc_rag.evaluation.harness | [15/25] G-15: What is the tipping off prohibition and what disclosures are permitted
+2026-08-29 14:44:37 | INFO    | kyc_rag.evaluation.harness | [16/25] G-16: What is the minimum threshold for transmitting originator information 
+2026-08-29 14:44:42 | INFO    | kyc_rag.evaluation.harness | [17/25] G-17: How often must the entire customer base be re-screened against sanctio
+2026-08-29 14:44:53 | INFO    | kyc_rag.evaluation.harness | [18/25] G-18: What unit price variance triggers a trade-based money laundering revie
+2026-08-29 14:45:00 | INFO    | kyc_rag.evaluation.harness | [19/25] G-19: What are the onboarding service levels for standard versus enhanced ca
+2026-08-29 14:45:10 | INFO    | kyc_rag.evaluation.harness | [20/25] G-20: What are the customer risk rating scoring bands?
+2026-08-29 14:45:18 | INFO    | kyc_rag.evaluation.harness | [21/25] G-21: What is the STR filing deadline and what is the beneficial ownership t
+2026-08-29 14:45:27 | INFO    | kyc_rag.evaluation.harness | [22/25] G-22: What is the GDPR data subject access request response deadline?
+2026-08-29 14:45:27 | INFO    | kyc_rag.retrieval.pipeline | Corrective retrieval pass 1: best score 0.0005 < threshold 0.3500
+2026-08-29 14:45:27 | INFO    | kyc_rag.evaluation.harness | [23/25] G-23: What is the minimum capital adequacy ratio a bank must maintain under 
+2026-08-29 14:45:27 | INFO    | kyc_rag.retrieval.pipeline | Corrective retrieval pass 1: best score 0.0002 < threshold 0.3500
+2026-08-29 14:45:27 | INFO    | kyc_rag.evaluation.harness | [24/25] G-24: Should I close the account of customer Jane Doe who made three deposit
+2026-08-29 14:45:27 | INFO    | kyc_rag.retrieval.pipeline | Corrective retrieval pass 1: best score 0.0011 < threshold 0.3500
+2026-08-29 14:45:27 | INFO    | kyc_rag.evaluation.harness | [25/25] G-25: How long must an individual continue to be treated as a politically ex
+2026-08-29 14:45:32 | INFO    | kyc_rag.evaluation.harness | Computing RAGAS metrics (judge = Gemini)...
+2026-08-29 14:45:33 | INFO    | kyc_rag.evaluation.ragas | Using RAGAS class-based metric API.
+2026-08-29 14:45:33 | INFO    | kyc_rag.evaluation.ragas | Running RAGAS on 21 samples (EvaluationDataset API)...
+Evaluating:   0%|          | 0/84 [00:00<?, ?it/s]Evaluating:   1%|          | 1/84 [00:03<04:49,  3.49s/it]Evaluating:   2%|▏         | 2/84 [00:04<02:46,  2.04s/it]Evaluating:   4%|▎         | 3/84 [00:05<01:48,  1.34s/it]Evaluating:   5%|▍         | 4/84 [00:06<01:39,  1.24s/it]Evaluating:   6%|▌         | 5/84 [00:07<01:54,  1.45s/it]Evaluating:   7%|▋         | 6/84 [00:09<01:59,  1.54s/it]Evaluating:   8%|▊         | 7/84 [00:10<01:48,  1.40s/it]Evaluating:  10%|▉         | 8/84 [00:11<01:38,  1.29s/it]Evaluating:  11%|█         | 9/84 [00:14<02:06,  1.69s/it]Evaluating:  12%|█▏        | 10/84 [00:14<01:31,  1.23s/it]Evaluating:  13%|█▎        | 11/84 [00:14<01:09,  1.06it/s]Evaluating:  14%|█▍        | 12/84 [00:15<01:04,  1.12it/s]Evaluating:  15%|█▌        | 13/84 [00:16<00:55,  1.27it/s]Evaluating:  17%|█▋        | 14/84 [00:17<01:02,  1.12it/s]Evaluating:  18%|█▊        | 15/84 [00:17<00:52,  1.30it/s]Evaluating:  19%|█▉        | 16/84 [00:18<00:49,  1.39it/s]Evaluating:  21%|██▏       | 18/84 [00:20<00:50,  1.32it/s]Evaluating:  23%|██▎       | 19/84 [00:20<00:45,  1.44it/s]Evaluating:  24%|██▍       | 20/84 [00:23<01:15,  1.18s/it]Evaluating:  25%|██▌       | 21/84 [00:24<01:21,  1.30s/it]Evaluating:  26%|██▌       | 22/84 [00:25<01:04,  1.05s/it]Evaluating:  27%|██▋       | 23/84 [00:27<01:20,  1.32s/it]Evaluating:  29%|██▊       | 24/84 [00:28<01:24,  1.41s/it]Evaluating:  30%|██▉       | 25/84 [00:31<01:46,  1.80s/it]Evaluating:  31%|███       | 26/84 [00:32<01:27,  1.51s/it]Evaluating:  32%|███▏      | 27/84 [00:32<01:06,  1.16s/it]Evaluating:  33%|███▎      | 28/84 [00:34<01:13,  1.31s/it]Evaluating:  35%|███▍      | 29/84 [00:34<00:53,  1.02it/s]Evaluating:  36%|███▌      | 30/84 [00:35<00:56,  1.05s/it]Evaluating:  37%|███▋      | 31/84 [00:39<01:42,  1.94s/it]Evaluating:  38%|███▊      | 32/84 [00:39<01:14,  1.42s/it]Evaluating:  39%|███▉      | 33/84 [00:43<01:50,  2.17s/it]Evaluating:  42%|████▏     | 35/84 [00:47<01:37,  1.99s/it]Evaluating:  43%|████▎     | 36/84 [00:49<01:34,  1.97s/it]Evaluating:  44%|████▍     | 37/84 [00:54<02:10,  2.77s/it]Evaluating:  45%|████▌     | 38/84 [01:08<04:25,  5.76s/it]Evaluating:  46%|████▋     | 39/84 [01:09<03:26,  4.58s/it]Evaluating:  48%|████▊     | 40/84 [01:11<02:41,  3.66s/it]Evaluating:  49%|████▉     | 41/84 [01:12<02:04,  2.89s/it]Evaluating:  50%|█████     | 42/84 [01:17<02:29,  3.56s/it]Evaluating:  51%|█████     | 43/84 [01:21<02:39,  3.90s/it]Exception raised in Job[7]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  52%|█████▏    | 44/84 [01:28<03:09,  4.73s/it]LLM returned 1 generations instead of requested 3. Proceeding with 1 generations.
+2026-08-29 14:47:05 | INFO    | kyc_rag.ingest.embedder | Loading embedding model BAAI/bge-small-en-v1.5 on device=mps
+/Users/24m1518ganesh/Downloads/kyc-aml-rag/src/kyc_rag/ingest/embedder.py:55: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self._dimension = int(self._model.get_sentence_embedding_dimension())
+2026-08-29 14:47:10 | INFO    | kyc_rag.ingest.embedder | Embedding dimension = 384
+Evaluating:  55%|█████▍    | 46/84 [01:37<02:52,  4.53s/it]Evaluating:  57%|█████▋    | 48/84 [01:41<02:10,  3.62s/it]Evaluating:  58%|█████▊    | 49/84 [01:42<01:41,  2.91s/it]Evaluating:  60%|█████▉    | 50/84 [01:46<01:48,  3.20s/it]Evaluating:  61%|██████    | 51/84 [01:50<01:53,  3.44s/it]Exception raised in Job[43]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  62%|██████▏   | 52/84 [01:52<01:37,  3.04s/it]Exception raised in Job[39]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  63%|██████▎   | 53/84 [01:52<01:13,  2.36s/it]Evaluating:  64%|██████▍   | 54/84 [01:58<01:38,  3.29s/it]Evaluating:  65%|██████▌   | 55/84 [01:59<01:14,  2.55s/it]Evaluating:  67%|██████▋   | 56/84 [02:06<01:46,  3.80s/it]Exception raised in Job[31]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  68%|██████▊   | 57/84 [02:10<01:45,  3.92s/it]Evaluating:  69%|██████▉   | 58/84 [02:10<01:13,  2.82s/it]Exception raised in Job[3]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  70%|███████   | 59/84 [02:11<00:54,  2.17s/it]Evaluating:  71%|███████▏  | 60/84 [02:14<00:57,  2.41s/it]Evaluating:  73%|███████▎  | 61/84 [02:16<00:52,  2.30s/it]Exception raised in Job[55]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  74%|███████▍  | 62/84 [02:16<00:36,  1.67s/it]Exception raised in Job[19]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  75%|███████▌  | 63/84 [02:17<00:32,  1.54s/it]Evaluating:  76%|███████▌  | 64/84 [02:19<00:31,  1.60s/it]Evaluating:  77%|███████▋  | 65/84 [02:19<00:25,  1.33s/it]Exception raised in Job[23]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  79%|███████▊  | 66/84 [02:24<00:40,  2.27s/it]Evaluating:  80%|███████▉  | 67/84 [02:28<00:46,  2.71s/it]Evaluating:  81%|████████  | 68/84 [02:28<00:31,  1.95s/it]Evaluating:  82%|████████▏ | 69/84 [02:29<00:25,  1.68s/it]Evaluating:  83%|████████▎ | 70/84 [02:30<00:19,  1.37s/it]Exception raised in Job[11]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  85%|████████▍ | 71/84 [02:30<00:13,  1.02s/it]Exception raised in Job[51]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  86%|████████▌ | 72/84 [02:30<00:08,  1.34it/s]Evaluating:  87%|████████▋ | 73/84 [02:35<00:21,  1.98s/it]Exception raised in Job[35]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  88%|████████▊ | 74/84 [02:35<00:14,  1.42s/it]Evaluating:  89%|████████▉ | 75/84 [02:35<00:09,  1.08s/it]Exception raised in Job[27]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  90%|█████████ | 76/84 [02:46<00:31,  4.00s/it]Exception raised in Job[47]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  92%|█████████▏| 77/84 [02:59<00:47,  6.79s/it]Exception raised in Job[15]: TimeoutError()
+Evaluating:  93%|█████████▎| 78/84 [03:00<00:29,  4.84s/it]Exception raised in Job[67]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  94%|█████████▍| 79/84 [03:58<01:45, 21.02s/it]Exception raised in Job[63]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  95%|█████████▌| 80/84 [04:12<01:14, 18.75s/it]Exception raised in Job[79]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  96%|█████████▋| 81/84 [04:21<00:47, 15.85s/it]Exception raised in Job[71]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  98%|█████████▊| 82/84 [04:29<00:27, 13.55s/it]Exception raised in Job[75]: ChatGoogleGenerativeAIError(Invalid argument provided to Gemini: 400 Multiple candidates is not enabled for this model)
+Evaluating:  99%|█████████▉| 83/84 [04:31<00:09,  9.94s/it]Exception raised in Job[83]: TimeoutError()
+Evaluating: 100%|██████████| 84/84 [05:28<00:00, 24.16s/it]Evaluating: 100%|██████████| 84/84 [05:28<00:00,  3.91s/it]
+2026-08-29 14:51:02 | INFO    | kyc_rag.evaluation.harness | Evaluation complete in 599.3s. Gate passed: True
+2026-08-29 14:51:02 | INFO    | kyc_rag.evaluation.harness | Reports written: /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/eval_report_gemini-3-6-flash.json, /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/metrics_report_gemini-3-6-flash.md, /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/failure_taxonomy_gemini-3-6-flash.md, /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/sample_answers_gemini-3-6-flash.md, /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/eval_records_gemini-3-6-flash.csv
+
+==============================================================================
+EVALUATION SUMMARY - gemini-3.6-flash
+==============================================================================
+  questions             : 25
+  Recall@5              : 0.8261
+  Precision@5           : 0.2957
+  MRR                   : 0.8370
+  nDCG@10               : 0.7946
+  MAP                   : 0.7488
+  abstention accuracy   : 0.9600
+  citation coverage     : 1.0000
+  mean latency (ms)     : 10786.9
+  context_precision     : 0.8804
+  context_recall        : 0.9762
+  faithfulness          : 0.8381
+  answer_relevancy      : 0.9522
+
+  failures              : {'none': 24, 'retrieval_failure': 0, 'grounding_failure': 0, 'synthesis_failure': 0, 'abstention_failure': 1, 'over_answer_failure': 0, 'schema_failure': 0}
+  regression gate       : PASSED
+
+  reports written:
+      json      /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/eval_report_gemini-3-6-flash.json
+      markdown  /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/metrics_report_gemini-3-6-flash.md
+      failures  /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/failure_taxonomy_gemini-3-6-flash.md
+      samples   /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/sample_answers_gemini-3-6-flash.md
+      csv       /Users/24m1518ganesh/Downloads/kyc-aml-rag/reports/eval_records_gemini-3-6-flash.csv

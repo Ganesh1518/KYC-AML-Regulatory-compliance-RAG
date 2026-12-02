@@ -1,0 +1,48 @@
+# =============================================================================
+# KYC / AML RAG Assistant - pinned dependency set
+# Target: Python 3.12.x  |  torch 2.8.0  |  macOS (arm64/x86) + Windows x86_64
+# No Docker. No external database service. pip + Python only.
+# =============================================================================
+
+# --- core numerics ---------------------------------------------------------
+numpy>=1.26.4,<2.3.0
+scipy>=1.11.0
+
+# --- deep learning runtime (pinned per requirement) ------------------------
+torch==2.8.0
+
+# --- embeddings + cross-encoder reranker -----------------------------------
+sentence-transformers>=3.3.0,<6.0.0
+transformers>=4.44.0,<5.0.0
+huggingface-hub>=0.24.0
+
+# --- vector store (in-process, no server) ----------------------------------
+faiss-cpu>=1.8.0,<2.0.0
+
+# --- lexical retrieval ------------------------------------------------------
+rank-bm25>=0.2.2
+
+# --- orchestration ----------------------------------------------------------
+langchain>=0.3.0,<0.4.0
+langchain-core>=0.3.0,<0.4.0
+langchain-community>=0.3.0,<0.4.0
+langchain-google-genai>=2.0.0,<3.0.0
+google-generativeai>=0.8.0
+
+# --- structured output / config / utils ------------------------------------
+pydantic>=2.7.0,<3.0.0
+PyYAML>=6.0.1
+python-dotenv>=1.0.1
+tenacity>=8.2.3
+tqdm>=4.66.0
+pandas>=2.2.0
+
+# --- evaluation -------------------------------------------------------------
+ragas>=0.2.9,<0.4.0
+datasets>=2.19.0
+
+# --- interface (optional but committed) ------------------------------------
+streamlit>=1.38.0
+
+# --- tests ------------------------------------------------------------------
+pytest>=8.2.0

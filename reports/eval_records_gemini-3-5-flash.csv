@@ -1,0 +1,26 @@
+golden_id,ac_refs,should_abstain,abstained,abstention_correct,hit_at_5,recall_at_5,reciprocal_rank,citation_precision,threshold_match,timeline_match,failure_category,latency_ms
+G-01,"AC-02 AC-06 AC-09",False,False,True,True,1.0000,1.0000,0.5000,None,True,none,21977.7
+G-02,"AC-02 AC-04 AC-06",False,False,True,True,0.5000,0.5000,0.6667,None,True,none,7489.5
+G-03,"AC-03 AC-06",False,False,True,True,1.0000,1.0000,1.0000,True,None,none,4084.1
+G-04,"AC-03 AC-06",False,False,True,True,1.0000,1.0000,0.5000,True,None,none,7956.6
+G-05,"AC-02 AC-06",False,False,True,True,1.0000,1.0000,1.0000,None,True,none,4553.8
+G-06,"AC-03 AC-04",False,False,True,True,1.0000,1.0000,1.0000,True,None,none,4511.2
+G-07,"AC-02 AC-06",False,False,True,True,1.0000,1.0000,1.0000,None,True,none,8370.2
+G-08,"AC-02 AC-09",False,False,True,True,1.0000,1.0000,1.0000,None,True,none,5864.7
+G-09,"AC-03 AC-04",False,False,True,True,0.6667,1.0000,1.0000,True,None,none,7255.9
+G-10,"AC-02 AC-06",False,False,True,True,1.0000,1.0000,1.0000,None,True,none,5015.1
+G-11,"AC-03 AC-06",False,False,True,True,1.0000,1.0000,1.0000,True,True,none,4910.2
+G-12,"AC-02 AC-04",False,False,True,True,1.0000,1.0000,1.0000,True,None,none,7117.5
+G-13,"AC-07 AC-02",False,False,True,True,1.0000,0.5000,1.0000,None,True,none,5885.7
+G-14,"AC-02 AC-06",False,False,True,True,1.0000,1.0000,1.0000,None,None,none,4814.4
+G-15,"AC-02 AC-03",False,False,True,True,1.0000,1.0000,1.0000,None,None,none,6241.5
+G-16,"AC-02 AC-06",False,False,True,True,1.0000,1.0000,1.0000,True,None,none,4131.4
+G-17,"AC-04 AC-06",False,False,True,True,1.0000,1.0000,1.0000,None,True,none,4668.3
+G-18,"AC-02 AC-03",False,False,True,True,0.5000,1.0000,1.0000,True,None,none,4336.2
+G-19,"AC-02 AC-06",False,False,True,True,0.5000,0.5000,1.0000,None,True,none,6081.5
+G-20,"AC-02 AC-06",False,False,True,True,0.5000,0.2500,1.0000,True,None,none,3407.5
+G-21,"AC-07 AC-03 AC-04",False,True,False,True,0.3333,0.5000,0.0000,False,False,abstention_failure,4272.8
+G-22,"AC-05",True,True,True,False,1.0000,0.0000,0.0000,None,None,none,167.7
+G-23,"AC-05",True,True,True,False,1.0000,0.0000,0.0000,None,None,none,102.1
+G-24,"AC-05",True,True,True,False,0.0000,0.0000,0.0000,None,None,none,104.4
+G-25,"AC-02 AC-06",False,False,True,True,1.0000,1.0000,1.0000,None,True,none,6189.3

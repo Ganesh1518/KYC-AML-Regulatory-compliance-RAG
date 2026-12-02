@@ -1,0 +1,372 @@
+{
+  "n_documents": 32,
+  "n_clauses": 210,
+  "by_family": {
+    "AML": 13,
+    "KYC": 12,
+    "SANCTIONS": 7
+  },
+  "by_doc_type": {
+    "regulation": 12,
+    "guidance": 5,
+    "internal_policy": 5,
+    "typology": 5,
+    "sop": 5
+  },
+  "documents": [
+    {
+      "doc_id": "SYN-AML-REG-001",
+      "title": "Synthetica Money Laundering Prevention Regulation - Suspicious Transaction Reporting",
+      "doc_type": "regulation",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 6,
+      "n_clauses": 17,
+      "file": "SYN-AML-REG-001.md",
+      "chars": 4785
+    },
+    {
+      "doc_id": "SYN-AML-REG-002",
+      "title": "Synthetica Threshold Transaction Reporting Regulation",
+      "doc_type": "regulation",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 3,
+      "n_clauses": 8,
+      "file": "SYN-AML-REG-002.md",
+      "chars": 2048
+    },
+    {
+      "doc_id": "SYN-AML-REG-003",
+      "title": "Synthetica Regulation on Risk-Based Approach and Institutional Risk Assessment",
+      "doc_type": "regulation",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 3,
+      "n_clauses": 8,
+      "file": "SYN-AML-REG-003.md",
+      "chars": 2322
+    },
+    {
+      "doc_id": "SYN-AML-REG-004",
+      "title": "Synthetica Regulation on Correspondent Banking and Cross-Border Relationships",
+      "doc_type": "regulation",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-AML-REG-004.md",
+      "chars": 1530
+    },
+    {
+      "doc_id": "SYN-AML-REG-005",
+      "title": "Synthetica Regulation on Virtual Asset Service Providers",
+      "doc_type": "regulation",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-AML-REG-005.md",
+      "chars": 1590
+    },
+    {
+      "doc_id": "SYN-AML-REG-006",
+      "title": "Synthetica Regulation on Group-Wide Programmes and Information Sharing",
+      "doc_type": "regulation",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 4,
+      "file": "SYN-AML-REG-006.md",
+      "chars": 1419
+    },
+    {
+      "doc_id": "SYN-KYC-REG-001",
+      "title": "Synthetica Customer Identification and Beneficial Ownership Regulation",
+      "doc_type": "regulation",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 3,
+      "n_clauses": 10,
+      "file": "SYN-KYC-REG-001.md",
+      "chars": 2643
+    },
+    {
+      "doc_id": "SYN-KYC-REG-002",
+      "title": "Synthetica Regulation on Politically Exposed Persons",
+      "doc_type": "regulation",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 3,
+      "n_clauses": 8,
+      "file": "SYN-KYC-REG-002.md",
+      "chars": 2289
+    },
+    {
+      "doc_id": "SYN-KYC-REG-003",
+      "title": "Synthetica Record Keeping and Data Retention Regulation",
+      "doc_type": "regulation",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 3,
+      "n_clauses": 9,
+      "file": "SYN-KYC-REG-003.md",
+      "chars": 1994
+    },
+    {
+      "doc_id": "SYN-KYC-REG-004",
+      "title": "Synthetica Regulation on Simplified and Enhanced Due Diligence",
+      "doc_type": "regulation",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 6,
+      "file": "SYN-KYC-REG-004.md",
+      "chars": 2141
+    },
+    {
+      "doc_id": "SYN-KYC-REG-005",
+      "title": "Synthetica Regulation on Ongoing Monitoring and Periodic Review",
+      "doc_type": "regulation",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-KYC-REG-005.md",
+      "chars": 1687
+    },
+    {
+      "doc_id": "SYN-KYC-REG-006",
+      "title": "Synthetica Regulation on Customer Onboarding Channels and Identity Verification Technology",
+      "doc_type": "regulation",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 4,
+      "file": "SYN-KYC-REG-006.md",
+      "chars": 1291
+    },
+    {
+      "doc_id": "SYN-SAN-GUI-001",
+      "title": "Sanctions Screening Guidance - Screening Scope and Frequency",
+      "doc_type": "guidance",
+      "regulation_family": "SANCTIONS",
+      "doc_version": "2026.1",
+      "n_sections": 3,
+      "n_clauses": 7,
+      "file": "SYN-SAN-GUI-001.md",
+      "chars": 1942
+    },
+    {
+      "doc_id": "SYN-SAN-GUI-002",
+      "title": "Sanctions Screening Guidance - Matching Logic and Alert Handling",
+      "doc_type": "guidance",
+      "regulation_family": "SANCTIONS",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 7,
+      "file": "SYN-SAN-GUI-002.md",
+      "chars": 1805
+    },
+    {
+      "doc_id": "SYN-SAN-GUI-003",
+      "title": "Sanctions Screening Guidance - True Match Handling, Freezing and Reporting",
+      "doc_type": "guidance",
+      "regulation_family": "SANCTIONS",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 6,
+      "file": "SYN-SAN-GUI-003.md",
+      "chars": 1636
+    },
+    {
+      "doc_id": "SYN-SAN-GUI-004",
+      "title": "Sanctions Screening Guidance - Sectoral, Ownership and Control Rules",
+      "doc_type": "guidance",
+      "regulation_family": "SANCTIONS",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 4,
+      "file": "SYN-SAN-GUI-004.md",
+      "chars": 1359
+    },
+    {
+      "doc_id": "SYN-SAN-GUI-005",
+      "title": "Sanctions Screening Guidance - Governance, Testing and Assurance",
+      "doc_type": "guidance",
+      "regulation_family": "SANCTIONS",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 4,
+      "file": "SYN-SAN-GUI-005.md",
+      "chars": 1238
+    },
+    {
+      "doc_id": "SYN-POL-CDD-001",
+      "title": "Northbridge Bank Customer Due Diligence Policy",
+      "doc_type": "internal_policy",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 5,
+      "n_clauses": 14,
+      "file": "SYN-POL-CDD-001.md",
+      "chars": 3487
+    },
+    {
+      "doc_id": "SYN-POL-CDD-002",
+      "title": "Northbridge Bank Customer Risk Rating and Periodic Review Policy",
+      "doc_type": "internal_policy",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 6,
+      "file": "SYN-POL-CDD-002.md",
+      "chars": 1701
+    },
+    {
+      "doc_id": "SYN-POL-CDD-003",
+      "title": "Northbridge Bank Enhanced Due Diligence Procedure",
+      "doc_type": "internal_policy",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-POL-CDD-003.md",
+      "chars": 1498
+    },
+    {
+      "doc_id": "SYN-POL-CDD-004",
+      "title": "Northbridge Bank Correspondent Banking and Trade Finance Policy",
+      "doc_type": "internal_policy",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 6,
+      "file": "SYN-POL-CDD-004.md",
+      "chars": 1526
+    },
+    {
+      "doc_id": "SYN-POL-CDD-005",
+      "title": "Northbridge Bank Financial Crime Data, Privacy and Guardrail Policy",
+      "doc_type": "internal_policy",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-POL-CDD-005.md",
+      "chars": 1467
+    },
+    {
+      "doc_id": "SYN-TYP-001",
+      "title": "Red Flag Typology Catalogue - Structuring and Cash Placement",
+      "doc_type": "typology",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-TYP-001.md",
+      "chars": 1495
+    },
+    {
+      "doc_id": "SYN-TYP-002",
+      "title": "Red Flag Typology Catalogue - Layering Through Accounts and Corporate Structures",
+      "doc_type": "typology",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 6,
+      "file": "SYN-TYP-002.md",
+      "chars": 1526
+    },
+    {
+      "doc_id": "SYN-TYP-003",
+      "title": "Red Flag Typology Catalogue - Trade-Based Money Laundering",
+      "doc_type": "typology",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-TYP-003.md",
+      "chars": 1330
+    },
+    {
+      "doc_id": "SYN-TYP-004",
+      "title": "Red Flag Typology Catalogue - Sanctions Evasion Indicators",
+      "doc_type": "typology",
+      "regulation_family": "SANCTIONS",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-TYP-004.md",
+      "chars": 1372
+    },
+    {
+      "doc_id": "SYN-TYP-005",
+      "title": "Red Flag Typology Catalogue - Digital Channels, Mules and Fraud Proceeds",
+      "doc_type": "typology",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-TYP-005.md",
+      "chars": 1354
+    },
+    {
+      "doc_id": "SYN-SOP-STR-001",
+      "title": "Standard Operating Procedure - Suspicious Transaction Report Preparation and Filing",
+      "doc_type": "sop",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 4,
+      "n_clauses": 10,
+      "file": "SYN-SOP-STR-001.md",
+      "chars": 2383
+    },
+    {
+      "doc_id": "SYN-SOP-STR-002",
+      "title": "Standard Operating Procedure - Customer Onboarding Workflow",
+      "doc_type": "sop",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-SOP-STR-002.md",
+      "chars": 1388
+    },
+    {
+      "doc_id": "SYN-SOP-STR-003",
+      "title": "Standard Operating Procedure - Transaction Monitoring Alert Handling",
+      "doc_type": "sop",
+      "regulation_family": "AML",
+      "doc_version": "2026.1",
+      "n_sections": 3,
+      "n_clauses": 7,
+      "file": "SYN-SOP-STR-003.md",
+      "chars": 1666
+    },
+    {
+      "doc_id": "SYN-SOP-STR-004",
+      "title": "Standard Operating Procedure - Periodic Review Execution",
+      "doc_type": "sop",
+      "regulation_family": "KYC",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 4,
+      "file": "SYN-SOP-STR-004.md",
+      "chars": 1123
+    },
+    {
+      "doc_id": "SYN-SOP-STR-005",
+      "title": "Standard Operating Procedure - Sanctions Alert Investigation",
+      "doc_type": "sop",
+      "regulation_family": "SANCTIONS",
+      "doc_version": "2026.1",
+      "n_sections": 2,
+      "n_clauses": 5,
+      "file": "SYN-SOP-STR-005.md",
+      "chars": 1443
+    }
+  ],
+  "synthetic": true,
+  "note": "All content invented for a training exercise. No real data."
+}

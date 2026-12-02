@@ -1,0 +1,1159 @@
+{
+  "model_name": "gemini-3.5-flash",
+  "run_id": "20260829T093206Z",
+  "timestamp": "2026-08-29T09:39:37.765030+00:00",
+  "fingerprint": {
+    "chunker_version": "1.2",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "llm_model": "gemini-3.5-flash",
+    "fusion_method": "rrf",
+    "rrf_k": 60,
+    "top_k": 5,
+    "seed": 42
+  },
+  "n_questions": 25,
+  "retrieval": {
+    "n_questions": 23,
+    "hit_rate_at_k": {
+      "1": 0.7391,
+      "3": 0.913,
+      "5": 0.9565,
+      "10": 0.9565
+    },
+    "recall_at_k": {
+      "1": 0.4928,
+      "3": 0.7826,
+      "5": 0.8261,
+      "10": 0.8261
+    },
+    "precision_at_k": {
+      "1": 0.7391,
+      "3": 0.4638,
+      "5": 0.2957,
+      "10": 0.1478
+    },
+    "mrr": 0.837,
+    "ndcg_at_10": 0.7946,
+    "map_score": 0.7488
+  },
+  "ragas": {
+    "context_precision": 0.8804,
+    "context_recall": 0.9762,
+    "faithfulness": 0.9921,
+    "answer_relevancy": null,
+    "computed": true,
+    "error": null
+  },
+  "abstention_accuracy": 0.96,
+  "citation_coverage": 1.0,
+  "mean_latency_ms": 5580.4,
+  "failure_counts": {
+    "none": 24,
+    "retrieval_failure": 0,
+    "grounding_failure": 0,
+    "synthesis_failure": 0,
+    "abstention_failure": 1,
+    "over_answer_failure": 0,
+    "schema_failure": 0
+  },
+  "records": [
+    {
+      "golden_id": "G-01",
+      "question": "What is the reporting timeline for filing a suspicious transaction report?",
+      "ac_refs": [
+        "AC-02",
+        "AC-06",
+        "AC-09"
+      ],
+      "answer": "A Suspicious Transaction Report must be filed within 7 calendar days of the date the suspicion was established, or within 24 hours if the suspicion involves terrorist financing. If the suspicious activity continues, a continuing activity report must be filed every 90 calendar days.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-SOP-STR-001#3.1",
+        "SYN-AML-REG-001#4.3",
+        "SYN-AML-REG-001#6.1",
+        "SYN-AML-REG-001#4.4",
+        "SYN-AML-REG-002#3.1"
+      ],
+      "answer_citation_ids": [
+        "SYN-AML-REG-001#4.3",
+        "SYN-AML-REG-001#4.4"
+      ],
+      "expected_contexts": [
+        "SYN-AML-REG-001#4.3",
+        "SYN-SOP-STR-001#3.1"
+      ],
+      "contexts": [
+        "3.1 Filing Window: Once the Money Laundering Reporting Officer confirms a reportable suspicion, the Suspicious Transaction Report must be filed with the Financial Intelligence Unit within 7 calendar days of the date the suspicion was established.\n3.2 Quality Checklist: Before submission the report must be checked for a complete subject description, a clear narrative of why the activity is suspicious, the value and period of the activity, and attachment of supporting evidence.\n3.3 Acknowledgement Tracking: The submission acknowledgement reference must be recorded in the case file within 1 business day of receipt.",
+        "4.1 Duty to Report: A reporting entity must submit a Suspicious Transaction Report to the Synthetica Financial Intelligence Unit whenever it knows, suspects, or has reasonable grounds to suspect money laundering or terrorist financing.\n4.2 Form of Report: Suspicious Transaction Reports must be submitted electronically through the FIU secure portal using the prescribed STR template. Paper submissions are accepted only during a certified portal outage.\n4.3 Reporting Timeline: A Suspicious Transaction Report must be filed with the Synthetica Financial Intelligence Unit within 7 calendar days of the date on which the suspicion was first established. Where the suspicion involves terrorist financing, the report must be filed within 24 hours.\n4.4 Continuing Activity Reports: Where suspicious activity continues after an initial report, a continuing activity report must be filed every 90 calendar days for as long as the activity persists and the relationship remains open.",
+        "6.1 Retention of Reports: Copies of all Suspicious Transaction Reports, together with the supporting analysis and the underlying transaction data, must be retained for 7 years from the date of filing.\n6.2 Availability to Supervisors: Retained records must be retrievable and producible to the supervisory authority within 5 business days of a written request.",
+        "4.1 Duty to Report: A reporting entity must submit a Suspicious Transaction Report to the Synthetica Financial Intelligence Unit whenever it knows, suspects, or has reasonable grounds to suspect money laundering or terrorist financing.\n4.2 Form of Report: Suspicious Transaction Reports must be submitted electronically through the FIU secure portal using the prescribed STR template. Paper submissions are accepted only during a certified portal outage.\n4.3 Reporting Timeline: A Suspicious Transaction Report must be filed with the Synthetica Financial Intelligence Unit within 7 calendar days of the date on which the suspicion was first established. Where the suspicion involves terrorist financing, the report must be filed within 24 hours.\n4.4 Continuing Activity Reports: Where suspicious activity continues after an initial report, a continuing activity report must be filed every 90 calendar days for as long as the activity persists and the relationship remains open.",
+        "3.1 Filing Deadline: A Cash Transaction Report must be submitted within 15 calendar days of the transaction date, or of the date on which the aggregation threshold was reached.\n3.2 Exempt Counterparties: Transactions between licensed financial institutions, and transactions with government departments listed in Schedule 2, are exempt from threshold reporting but remain subject to monitoring.\n3.3 Wire Transfer Threshold: Cross-border wire transfers of 1,000 Synthetica Dollars or more must carry complete originator and beneficiary information, including full name, account number and address."
+      ],
+      "reference_answer": "A Suspicious Transaction Report must be filed with the Synthetica Financial Intelligence Unit within 7 calendar days of the date on which the suspicion was first established. Where the suspicion involves terrorist financing, the report must be filed within 24 hours.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.5,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 21977.7,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-02",
+      "question": "What enhanced due diligence applies to a politically exposed person?",
+      "ac_refs": [
+        "AC-02",
+        "AC-04",
+        "AC-06"
+      ],
+      "answer": "Enhanced due diligence for a politically exposed person requires obtaining additional identifying information, establishing their source of wealth and source of funds, obtaining senior management approval, applying increased monitoring intensity, and conducting a documented relationship review at least every 12 months.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-KYC-REG-004#2.1",
+        "SYN-POL-CDD-001#3.2",
+        "SYN-KYC-REG-002#2.4",
+        "SYN-POL-CDD-001#3.3",
+        "SYN-KYC-REG-004#2.2"
+      ],
+      "answer_citation_ids": [
+        "SYN-KYC-REG-004#2.2",
+        "SYN-POL-CDD-001#3.2",
+        "SYN-KYC-REG-002#2.4"
+      ],
+      "expected_contexts": [
+        "SYN-KYC-REG-002#2.2",
+        "SYN-POL-CDD-001#3.2",
+        "SYN-KYC-REG-002#2.4",
+        "SYN-KYC-REG-002#2.3"
+      ],
+      "contexts": [
+        "2.1 Mandatory Triggers: Enhanced due diligence must be applied where the customer is rated High risk, where the customer or a beneficial owner is a politically exposed person, where the customer is established in a jurisdiction listed in Schedule 3, where the relationship is a correspondent banking relationship, or where the transaction is complex, unusually large or without apparent economic purpose.\n2.2 Required Measures: Enhanced due diligence requires obtaining additional identifying information, establishing the source of wealth and source of funds, obtaining senior management approval, and applying increased monitoring intensity.\n2.3 Non-Face-to-Face: Where a relationship is established without physical presence, at least one additional independent verification measure must be applied, such as a certified document, a video verification session, or a verified payment from an account in the customer's name at a regulated institution.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "2.1 Identification Systems: An entity must operate a risk-based system to determine whether a customer or beneficial owner is a politically exposed person, applied at onboarding and on an ongoing basis.\n2.2 Senior Management Approval: Establishing or continuing a business relationship with a politically exposed person requires the approval of senior management.\n2.3 Source of Wealth and Funds: The entity must take reasonable measures to establish the source of wealth and the source of funds of a politically exposed person and of any beneficial owner who is a politically exposed person.\n2.4 Enhanced Ongoing Monitoring: Business relationships with politically exposed persons must be subject to enhanced ongoing monitoring and to a documented relationship review at least once every 12 months.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "2.1 Mandatory Triggers: Enhanced due diligence must be applied where the customer is rated High risk, where the customer or a beneficial owner is a politically exposed person, where the customer is established in a jurisdiction listed in Schedule 3, where the relationship is a correspondent banking relationship, or where the transaction is complex, unusually large or without apparent economic purpose.\n2.2 Required Measures: Enhanced due diligence requires obtaining additional identifying information, establishing the source of wealth and source of funds, obtaining senior management approval, and applying increased monitoring intensity.\n2.3 Non-Face-to-Face: Where a relationship is established without physical presence, at least one additional independent verification measure must be applied, such as a certified document, a video verification session, or a verified payment from an account in the customer's name at a regulated institution."
+      ],
+      "reference_answer": "Enhanced due diligence applies. Senior management approval is required before establishing or continuing the relationship, the source of wealth and source of funds must be established, enhanced ongoing monitoring applies, and the relationship must be reviewed at least every 12 months.",
+      "hit_at_5": true,
+      "recall_at_5": 0.5,
+      "reciprocal_rank": 0.5,
+      "citation_precision": 0.6667,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 7489.5,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-03",
+      "question": "What is the beneficial ownership threshold for identifying a beneficial owner?",
+      "ac_refs": [
+        "AC-03",
+        "AC-06"
+      ],
+      "answer": "The beneficial ownership threshold is holding, directly or indirectly, 25 percent or more of the shares or voting rights of a legal person.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-KYC-REG-001#2.2",
+        "SYN-KYC-REG-001#2.1",
+        "SYN-KYC-REG-001#2.4",
+        "SYN-KYC-REG-001#2.3",
+        "SYN-POL-CDD-001#3.2"
+      ],
+      "answer_citation_ids": [
+        "SYN-KYC-REG-001#2.2"
+      ],
+      "expected_contexts": [
+        "SYN-KYC-REG-001#2.2"
+      ],
+      "contexts": [
+        "2.1 Definition of Beneficial Owner: A beneficial owner is a natural person who ultimately owns or controls a customer, or on whose behalf a transaction is conducted.\n2.2 Ownership Threshold: A natural person holding, directly or indirectly, 25 percent or more of the shares or voting rights of a legal person is a beneficial owner and must be identified and verified.\n2.3 Control Test: Where no natural person meets the 25 percent ownership threshold, the entity must identify any natural person exercising control by other means, and failing that, must identify the senior managing official.\n2.4 Layered Structures: Where ownership is held through intermediate entities, the entity must trace ownership through each layer until the natural person beneficial owners are identified, and must record the ownership chain.",
+        "2.1 Definition of Beneficial Owner: A beneficial owner is a natural person who ultimately owns or controls a customer, or on whose behalf a transaction is conducted.\n2.2 Ownership Threshold: A natural person holding, directly or indirectly, 25 percent or more of the shares or voting rights of a legal person is a beneficial owner and must be identified and verified.\n2.3 Control Test: Where no natural person meets the 25 percent ownership threshold, the entity must identify any natural person exercising control by other means, and failing that, must identify the senior managing official.\n2.4 Layered Structures: Where ownership is held through intermediate entities, the entity must trace ownership through each layer until the natural person beneficial owners are identified, and must record the ownership chain.",
+        "2.1 Definition of Beneficial Owner: A beneficial owner is a natural person who ultimately owns or controls a customer, or on whose behalf a transaction is conducted.\n2.2 Ownership Threshold: A natural person holding, directly or indirectly, 25 percent or more of the shares or voting rights of a legal person is a beneficial owner and must be identified and verified.\n2.3 Control Test: Where no natural person meets the 25 percent ownership threshold, the entity must identify any natural person exercising control by other means, and failing that, must identify the senior managing official.\n2.4 Layered Structures: Where ownership is held through intermediate entities, the entity must trace ownership through each layer until the natural person beneficial owners are identified, and must record the ownership chain.",
+        "2.1 Definition of Beneficial Owner: A beneficial owner is a natural person who ultimately owns or controls a customer, or on whose behalf a transaction is conducted.\n2.2 Ownership Threshold: A natural person holding, directly or indirectly, 25 percent or more of the shares or voting rights of a legal person is a beneficial owner and must be identified and verified.\n2.3 Control Test: Where no natural person meets the 25 percent ownership threshold, the entity must identify any natural person exercising control by other means, and failing that, must identify the senior managing official.\n2.4 Layered Structures: Where ownership is held through intermediate entities, the entity must trace ownership through each layer until the natural person beneficial owners are identified, and must record the ownership chain.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days."
+      ],
+      "reference_answer": "A natural person holding, directly or indirectly, 25 percent or more of the shares or voting rights of a legal person is a beneficial owner and must be identified and verified.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": true,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 4084.1,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-04",
+      "question": "At what value must a cash transaction report be filed for a single cash transaction?",
+      "ac_refs": [
+        "AC-03",
+        "AC-06"
+      ],
+      "answer": "A Cash Transaction Report must be filed for any single cash transaction, whether a deposit or a withdrawal, of 10,000 Synthetica Dollars or more.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-AML-REG-002#2.1",
+        "SYN-AML-REG-002#2.2",
+        "SYN-AML-REG-002#3.1",
+        "SYN-AML-REG-002#1.1",
+        "SYN-SOP-STR-001#3.1"
+      ],
+      "answer_citation_ids": [
+        "SYN-AML-REG-002#2.1",
+        "SYN-AML-REG-002#3.1"
+      ],
+      "expected_contexts": [
+        "SYN-AML-REG-002#2.1"
+      ],
+      "contexts": [
+        "2.1 Single Transaction Threshold: A Cash Transaction Report must be filed for any single cash transaction, whether a deposit or a withdrawal, of 10,000 Synthetica Dollars or more.\n2.2 Aggregation Rule: Multiple cash transactions conducted by or on behalf of the same customer must be aggregated where their combined value reaches 25,000 Synthetica Dollars within any rolling period of 7 calendar days.\n2.3 Currency Conversion: Transactions in foreign currency must be converted to Synthetica Dollars using the central bank reference rate applicable on the transaction date for the purpose of threshold assessment.",
+        "2.1 Single Transaction Threshold: A Cash Transaction Report must be filed for any single cash transaction, whether a deposit or a withdrawal, of 10,000 Synthetica Dollars or more.\n2.2 Aggregation Rule: Multiple cash transactions conducted by or on behalf of the same customer must be aggregated where their combined value reaches 25,000 Synthetica Dollars within any rolling period of 7 calendar days.\n2.3 Currency Conversion: Transactions in foreign currency must be converted to Synthetica Dollars using the central bank reference rate applicable on the transaction date for the purpose of threshold assessment.",
+        "3.1 Filing Deadline: A Cash Transaction Report must be submitted within 15 calendar days of the transaction date, or of the date on which the aggregation threshold was reached.\n3.2 Exempt Counterparties: Transactions between licensed financial institutions, and transactions with government departments listed in Schedule 2, are exempt from threshold reporting but remain subject to monitoring.\n3.3 Wire Transfer Threshold: Cross-border wire transfers of 1,000 Synthetica Dollars or more must carry complete originator and beneficiary information, including full name, account number and address.",
+        "1.1 Application: This Regulation prescribes mandatory reporting of cash and cash-equivalent transactions that meet or exceed prescribed thresholds, independent of any suspicion.\n1.2 Relationship to Suspicious Reporting: Compliance with threshold reporting does not discharge the separate obligation to file a Suspicious Transaction Report where suspicion exists.",
+        "3.1 Filing Window: Once the Money Laundering Reporting Officer confirms a reportable suspicion, the Suspicious Transaction Report must be filed with the Financial Intelligence Unit within 7 calendar days of the date the suspicion was established.\n3.2 Quality Checklist: Before submission the report must be checked for a complete subject description, a clear narrative of why the activity is suspicious, the value and period of the activity, and attachment of supporting evidence.\n3.3 Acknowledgement Tracking: The submission acknowledgement reference must be recorded in the case file within 1 business day of receipt."
+      ],
+      "reference_answer": "A Cash Transaction Report must be filed for any single cash transaction, deposit or withdrawal, of 10,000 Synthetica Dollars or more.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.5,
+      "threshold_match": true,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 7956.6,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-05",
+      "question": "How long must customer due diligence records be retained?",
+      "ac_refs": [
+        "AC-02",
+        "AC-06"
+      ],
+      "answer": "Customer due diligence records must be retained for 7 years from the date on which the business relationship ends.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-KYC-REG-003#2.1",
+        "SYN-KYC-REG-005#2.1",
+        "SYN-KYC-REG-003#2.2",
+        "SYN-AML-REG-001#6.2",
+        "SYN-POL-CDD-001#3.2"
+      ],
+      "answer_citation_ids": [
+        "SYN-KYC-REG-003#2.1"
+      ],
+      "expected_contexts": [
+        "SYN-KYC-REG-003#2.2",
+        "SYN-KYC-REG-003#2.1"
+      ],
+      "contexts": [
+        "2.1 Customer Due Diligence Records: Customer due diligence records must be retained for 7 years from the date on which the business relationship ends.\n2.2 Transaction Records: Transaction records must be retained for 7 years from the date of the transaction.\n2.3 Extension on Request: Where the supervisory authority or a law enforcement agency issues a written direction, the retention period must be extended for the period specified in that direction.\n2.4 Deletion Obligation: Records must be securely deleted once the applicable retention period expires, unless a lawful basis for continued retention exists and is documented.",
+        "2.1 Review Cycles: Customer due diligence information must be refreshed at least every 12 months for High risk customers, at least every 24 months for Medium risk customers, and at least every 48 months for Low risk customers.\n2.2 Trigger Events: A review must also be performed on the occurrence of a trigger event, including a change in beneficial ownership, a change in the customer's declared activity, an adverse media match, a sanctions or politically exposed person screening match, or the filing of a Suspicious Transaction Report.\n2.3 Overdue Reviews: Where a periodic review becomes more than 30 calendar days overdue, the relationship must be escalated to the compliance function and restrictions considered.",
+        "2.1 Customer Due Diligence Records: Customer due diligence records must be retained for 7 years from the date on which the business relationship ends.\n2.2 Transaction Records: Transaction records must be retained for 7 years from the date of the transaction.\n2.3 Extension on Request: Where the supervisory authority or a law enforcement agency issues a written direction, the retention period must be extended for the period specified in that direction.\n2.4 Deletion Obligation: Records must be securely deleted once the applicable retention period expires, unless a lawful basis for continued retention exists and is documented.",
+        "6.1 Retention of Reports: Copies of all Suspicious Transaction Reports, together with the supporting analysis and the underlying transaction data, must be retained for 7 years from the date of filing.\n6.2 Availability to Supervisors: Retained records must be retrievable and producible to the supervisory authority within 5 business days of a written request.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days."
+      ],
+      "reference_answer": "Customer due diligence records must be retained for 7 years from the date on which the business relationship ends. Transaction records must be retained for 7 years from the date of the transaction.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 4553.8,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-06",
+      "question": "What is the default fuzzy matching threshold for sanctions name screening?",
+      "ac_refs": [
+        "AC-03",
+        "AC-04"
+      ],
+      "answer": "The default fuzzy matching threshold for sanctions name screening is set at 85 percent similarity.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-SAN-GUI-002#1.2",
+        "SYN-SAN-GUI-002#1.1",
+        "SYN-SAN-GUI-003#1.3",
+        "SYN-SAN-GUI-001#2.1",
+        "SYN-SAN-GUI-002#1.3"
+      ],
+      "answer_citation_ids": [
+        "SYN-SAN-GUI-002#1.2"
+      ],
+      "expected_contexts": [
+        "SYN-SAN-GUI-002#1.2"
+      ],
+      "contexts": [
+        "1.1 Matching Algorithm: The screening engine must apply fuzzy matching capable of handling transpositions, phonetic variants, missing name components and common abbreviations.\n1.2 Fuzzy Match Threshold: The default fuzzy matching threshold is set at 85 percent similarity. Any change to this threshold requires documented approval from the Head of Sanctions Compliance and must be supported by a tuning analysis.\n1.3 Threshold Tuning Review: Matching thresholds must be reviewed at least every 12 months using a sample of known true and false matches, and the review outcome must be retained.",
+        "1.1 Matching Algorithm: The screening engine must apply fuzzy matching capable of handling transpositions, phonetic variants, missing name components and common abbreviations.\n1.2 Fuzzy Match Threshold: The default fuzzy matching threshold is set at 85 percent similarity. Any change to this threshold requires documented approval from the Head of Sanctions Compliance and must be supported by a tuning analysis.\n1.3 Threshold Tuning Review: Matching thresholds must be reviewed at least every 12 months using a sample of known true and false matches, and the review outcome must be retained.",
+        "1.1 Immediate Blocking: Where a match against a designated party is confirmed, the transaction must be blocked and must not be returned to the remitter without authorisation from the competent authority.\n1.2 Asset Freezing Timeline: Funds and economic resources belonging to a confirmed designated party must be frozen within 4 hours of confirmation, and in no case later than the end of the same business day.\n1.3 Reporting to the Authority: A confirmed sanctions match must be reported to the Synthetica Sanctions Authority within 1 business day of confirmation, using the prescribed freeze notification form.\n1.4 Prohibition on Notification: The customer must not be informed of the reason for a block or freeze beyond a statement that the institution is complying with legal obligations.",
+        "2.1 Onboarding and List Updates: Screening must be performed at onboarding before the relationship is activated, and the entire customer base must be re-screened within 24 hours of any sanctions list update being published.\n2.2 Transaction Screening: All cross-border payment instructions must be screened in real time before release. Domestic payments must be screened where any party is not an existing screened customer.\n2.3 Periodic Full-Base Screening: A full customer base screening must be performed at least every 30 calendar days irrespective of list update activity, to capture data-quality corrections.",
+        "1.1 Matching Algorithm: The screening engine must apply fuzzy matching capable of handling transpositions, phonetic variants, missing name components and common abbreviations.\n1.2 Fuzzy Match Threshold: The default fuzzy matching threshold is set at 85 percent similarity. Any change to this threshold requires documented approval from the Head of Sanctions Compliance and must be supported by a tuning analysis.\n1.3 Threshold Tuning Review: Matching thresholds must be reviewed at least every 12 months using a sample of known true and false matches, and the review outcome must be retained."
+      ],
+      "reference_answer": "The default fuzzy matching threshold is 85 percent similarity. Any change requires documented approval from the Head of Sanctions Compliance supported by a tuning analysis.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": true,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 4511.2,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-07",
+      "question": "How quickly must funds be frozen after a confirmed sanctions match, and when must it be reported?",
+      "ac_refs": [
+        "AC-02",
+        "AC-06"
+      ],
+      "answer": "Funds belonging to a confirmed designated party must be frozen within 4 hours of confirmation, and in no case later than the end of the same business day. Additionally, the confirmed sanctions match must be reported to the Synthetica Sanctions Authority within 1 business day of confirmation.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-SAN-GUI-003#1.3",
+        "SYN-SAN-GUI-003#1.2",
+        "SYN-SOP-STR-005#2.2",
+        "SYN-SAN-GUI-002#2.1",
+        "SYN-SOP-STR-005#2.1"
+      ],
+      "answer_citation_ids": [
+        "SYN-SAN-GUI-003#1.2",
+        "SYN-SAN-GUI-003#1.3"
+      ],
+      "expected_contexts": [
+        "SYN-SAN-GUI-003#1.2",
+        "SYN-SAN-GUI-003#1.3"
+      ],
+      "contexts": [
+        "1.1 Immediate Blocking: Where a match against a designated party is confirmed, the transaction must be blocked and must not be returned to the remitter without authorisation from the competent authority.\n1.2 Asset Freezing Timeline: Funds and economic resources belonging to a confirmed designated party must be frozen within 4 hours of confirmation, and in no case later than the end of the same business day.\n1.3 Reporting to the Authority: A confirmed sanctions match must be reported to the Synthetica Sanctions Authority within 1 business day of confirmation, using the prescribed freeze notification form.\n1.4 Prohibition on Notification: The customer must not be informed of the reason for a block or freeze beyond a statement that the institution is complying with legal obligations.",
+        "1.1 Immediate Blocking: Where a match against a designated party is confirmed, the transaction must be blocked and must not be returned to the remitter without authorisation from the competent authority.\n1.2 Asset Freezing Timeline: Funds and economic resources belonging to a confirmed designated party must be frozen within 4 hours of confirmation, and in no case later than the end of the same business day.\n1.3 Reporting to the Authority: A confirmed sanctions match must be reported to the Synthetica Sanctions Authority within 1 business day of confirmation, using the prescribed freeze notification form.\n1.4 Prohibition on Notification: The customer must not be informed of the reason for a block or freeze beyond a statement that the institution is complying with legal obligations.",
+        "2.1 Payment Alert Timeline: Real-time payment sanctions alerts must be investigated and dispositioned within 4 hours of generation.\n2.2 Escalation Path: Potential true matches must be escalated immediately to Sanctions Compliance, who must confirm or discount within 4 hours and, on confirmation, initiate the freeze within 4 hours as required by the Sanctions Screening Guidance.\n2.3 Documentation: Every disposition must record the analyst identity, the timestamp, the identifiers compared and the conclusion reached.",
+        "2.1 Alert Review Timeline: Sanctions alerts generated by real-time payment screening must be reviewed within 4 hours of generation. Customer screening alerts must be reviewed within 1 business day.\n2.2 Discounting a Match: An alert may be discounted only where at least two independent identifiers differ from the listed party. The reviewer must record which identifiers were compared.\n2.3 Escalation of Potential True Matches: A potential true match must be escalated to the Sanctions Compliance function immediately and must not be discounted by the first-line reviewer.\n2.4 Four-Eyes Requirement: Any decision to release a payment that generated a sanctions alert requires a second reviewer of at least equivalent seniority.",
+        "2.1 Payment Alert Timeline: Real-time payment sanctions alerts must be investigated and dispositioned within 4 hours of generation.\n2.2 Escalation Path: Potential true matches must be escalated immediately to Sanctions Compliance, who must confirm or discount within 4 hours and, on confirmation, initiate the freeze within 4 hours as required by the Sanctions Screening Guidance.\n2.3 Documentation: Every disposition must record the analyst identity, the timestamp, the identifiers compared and the conclusion reached."
+      ],
+      "reference_answer": "Funds and economic resources of a confirmed designated party must be frozen within 4 hours of confirmation and no later than the end of the same business day. The confirmed match must be reported to the Synthetica Sanctions Authority within 1 business day of confirmation.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 8370.2,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-08",
+      "question": "How often must customer due diligence information be refreshed for high, medium and low risk customers?",
+      "ac_refs": [
+        "AC-02",
+        "AC-09"
+      ],
+      "answer": "Customer due diligence information must be refreshed at least every 12 months for High risk customers, at least every 24 months for Medium risk customers, and at least every 48 months for Low risk customers.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-KYC-REG-005#2.1",
+        "SYN-POL-CDD-002#2.1",
+        "SYN-POL-CDD-001#3.1",
+        "SYN-KYC-REG-003#2.1",
+        "SYN-POL-CDD-001#4.3"
+      ],
+      "answer_citation_ids": [
+        "SYN-KYC-REG-005#2.1"
+      ],
+      "expected_contexts": [
+        "SYN-KYC-REG-005#2.1",
+        "SYN-POL-CDD-002#2.1"
+      ],
+      "contexts": [
+        "2.1 Review Cycles: Customer due diligence information must be refreshed at least every 12 months for High risk customers, at least every 24 months for Medium risk customers, and at least every 48 months for Low risk customers.\n2.2 Trigger Events: A review must also be performed on the occurrence of a trigger event, including a change in beneficial ownership, a change in the customer's declared activity, an adverse media match, a sanctions or politically exposed person screening match, or the filing of a Suspicious Transaction Report.\n2.3 Overdue Reviews: Where a periodic review becomes more than 30 calendar days overdue, the relationship must be escalated to the compliance function and restrictions considered.",
+        "2.1 Review Frequency: Periodic review is performed every 12 months for High risk customers, every 24 months for Medium risk customers, and every 48 months for Low risk customers, measured from the date of the last completed review.\n2.2 Review Content: A periodic review must confirm identity evidence remains valid, refresh beneficial ownership, re-screen for sanctions and politically exposed person status, compare actual to expected activity, and re-derive the risk rating.\n2.3 Escalation of Overdue Reviews: Reviews overdue by more than 30 calendar days must be reported to the Financial Crime Committee monthly, and the relationship placed under transaction restriction if overdue by more than 90 calendar days.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "2.1 Customer Due Diligence Records: Customer due diligence records must be retained for 7 years from the date on which the business relationship ends.\n2.2 Transaction Records: Transaction records must be retained for 7 years from the date of the transaction.\n2.3 Extension on Request: Where the supervisory authority or a law enforcement agency issues a written direction, the retention period must be extended for the period specified in that direction.\n2.4 Deletion Obligation: Records must be securely deleted once the applicable retention period expires, unless a lawful basis for continued retention exists and is documented.",
+        "4.1 Distinction: Source of wealth describes how the customer's total net worth was accumulated. Source of funds describes the origin of the specific monies used in the relationship. Both must be documented for enhanced due diligence cases.\n4.2 Evidence Standards: Source of wealth assertions must be corroborated by at least one independent document, such as audited accounts, a sale contract, a tax filing, or a probate document.\n4.3 Refresh: Source of wealth documentation must be refreshed at each periodic review for High risk customers."
+      ],
+      "reference_answer": "Customer due diligence information must be refreshed at least every 12 months for High risk customers, every 24 months for Medium risk customers, and every 48 months for Low risk customers.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 5864.7,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-09",
+      "question": "What are the red flags indicating structuring of cash deposits?",
+      "ac_refs": [
+        "AC-03",
+        "AC-04"
+      ],
+      "answer": "The primary indicator of structuring is the Threshold Avoidance Pattern, which consists of multiple cash deposits individually below the 10,000 Synthetica Dollar reporting threshold, conducted within any 5 business day window and aggregating above that threshold.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-TYP-001#1.1",
+        "SYN-TYP-002#2.1",
+        "SYN-TYP-001#1.2",
+        "SYN-TYP-001#1.3",
+        "SYN-TYP-001#2.2"
+      ],
+      "answer_citation_ids": [
+        "SYN-TYP-001#1.1"
+      ],
+      "expected_contexts": [
+        "SYN-TYP-001#1.1",
+        "SYN-TYP-001#2.1",
+        "SYN-TYP-001#1.2"
+      ],
+      "contexts": [
+        "1.1 Threshold Avoidance Pattern: Multiple cash deposits individually below the 10,000 Synthetica Dollar reporting threshold, conducted within any 5 business day window and aggregating above that threshold, is a primary indicator of structuring.\n1.2 Multi-Branch Deposits: Deposits made at several branches on the same day, or by several individuals into a single account, where no commercial rationale exists, indicate coordinated placement.\n1.3 Immediate Onward Transfer: Cash credited and transferred out within 48 hours with no retained balance and no apparent economic purpose is a placement and layering indicator.",
+        "2.1 Opaque Ownership: Ownership chains involving multiple jurisdictions, nominee shareholders or bearer instruments without a commercial explanation are a structural red flag.\n2.2 Dormant Company Reactivation: A newly acquired dormant company suddenly generating high-value transaction volumes shortly after a change in ownership is an indicator of misuse.\n2.3 Shared Attributes: Multiple unrelated corporate customers sharing an address, telephone number, signatory or IP address indicates a possible controlled network.",
+        "1.1 Threshold Avoidance Pattern: Multiple cash deposits individually below the 10,000 Synthetica Dollar reporting threshold, conducted within any 5 business day window and aggregating above that threshold, is a primary indicator of structuring.\n1.2 Multi-Branch Deposits: Deposits made at several branches on the same day, or by several individuals into a single account, where no commercial rationale exists, indicate coordinated placement.\n1.3 Immediate Onward Transfer: Cash credited and transferred out within 48 hours with no retained balance and no apparent economic purpose is a placement and layering indicator.",
+        "1.1 Threshold Avoidance Pattern: Multiple cash deposits individually below the 10,000 Synthetica Dollar reporting threshold, conducted within any 5 business day window and aggregating above that threshold, is a primary indicator of structuring.\n1.2 Multi-Branch Deposits: Deposits made at several branches on the same day, or by several individuals into a single account, where no commercial rationale exists, indicate coordinated placement.\n1.3 Immediate Onward Transfer: Cash credited and transferred out within 48 hours with no retained balance and no apparent economic purpose is a placement and layering indicator.",
+        "2.1 Threshold Awareness: A customer enquiring about the reporting threshold and subsequently adjusting transaction values just below it is a strong indicator warranting escalation.\n2.2 Refusal to Provide Information: Reluctance or refusal to explain the source of cash, or abandonment of a transaction when documentation is requested, is a reportable indicator even though the transaction was not completed."
+      ],
+      "reference_answer": "Multiple cash deposits individually below the 10,000 Synthetica Dollar reporting threshold conducted within any 5 business day window and aggregating above that threshold is a primary structuring indicator. Deposits at several branches on the same day, cash credited and transferred out within 48 hours, a customer enquiring about the reporting threshold and then adjusting values below it, and refusal to explain the source of cash are further indicators.",
+      "hit_at_5": true,
+      "recall_at_5": 0.6667,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": true,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 7255.9,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-10",
+      "question": "Within how many business days must an analyst escalate a suspicion to the MLRO?",
+      "ac_refs": [
+        "AC-02",
+        "AC-06"
+      ],
+      "answer": "An analyst must escalate a suspicion to the Money Laundering Reporting Officer without delay and in any event within 2 business days of concluding that a reasonable suspicion exists, or within 2 business days of the internal report being raised.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-AML-REG-001#3.1",
+        "SYN-SOP-STR-001#2.2",
+        "SYN-AML-REG-001#3.2",
+        "SYN-SOP-STR-001#3.1",
+        "SYN-AML-REG-001#4.3"
+      ],
+      "answer_citation_ids": [
+        "SYN-AML-REG-001#3.1",
+        "SYN-SOP-STR-001#2.2"
+      ],
+      "expected_contexts": [
+        "SYN-AML-REG-001#3.1",
+        "SYN-SOP-STR-001#2.2"
+      ],
+      "contexts": [
+        "3.1 Escalation to the MLRO: Where an analyst concludes that a reasonable suspicion exists, the matter must be escalated to the Money Laundering Reporting Officer without delay and in any event within 2 business days of that conclusion being reached.\n3.2 MLRO Determination: The Money Laundering Reporting Officer must determine whether to file an external report within 3 business days of receiving an internal escalation. The determination and its reasoning must be recorded in the case file.\n3.3 Records of Non-Filing: Where the Money Laundering Reporting Officer decides not to file an external report, the decision and its supporting rationale must be retained for the same period as filed reports.",
+        "2.1 Raising an Internal Report: Any employee forming a suspicion must raise an internal suspicion report through the case management system on the same business day, describing the activity factually and without speculation.\n2.2 Escalation Deadline: The analyst must complete the initial assessment and escalate to the Money Laundering Reporting Officer within 2 business days of the internal report being raised.\n2.3 Case File Contents: The case file must contain the transaction extract, the customer profile, the monitoring alert history, the analyst rationale and any customer contact record.",
+        "3.1 Escalation to the MLRO: Where an analyst concludes that a reasonable suspicion exists, the matter must be escalated to the Money Laundering Reporting Officer without delay and in any event within 2 business days of that conclusion being reached.\n3.2 MLRO Determination: The Money Laundering Reporting Officer must determine whether to file an external report within 3 business days of receiving an internal escalation. The determination and its reasoning must be recorded in the case file.\n3.3 Records of Non-Filing: Where the Money Laundering Reporting Officer decides not to file an external report, the decision and its supporting rationale must be retained for the same period as filed reports.",
+        "3.1 Filing Window: Once the Money Laundering Reporting Officer confirms a reportable suspicion, the Suspicious Transaction Report must be filed with the Financial Intelligence Unit within 7 calendar days of the date the suspicion was established.\n3.2 Quality Checklist: Before submission the report must be checked for a complete subject description, a clear narrative of why the activity is suspicious, the value and period of the activity, and attachment of supporting evidence.\n3.3 Acknowledgement Tracking: The submission acknowledgement reference must be recorded in the case file within 1 business day of receipt.",
+        "4.1 Duty to Report: A reporting entity must submit a Suspicious Transaction Report to the Synthetica Financial Intelligence Unit whenever it knows, suspects, or has reasonable grounds to suspect money laundering or terrorist financing.\n4.2 Form of Report: Suspicious Transaction Reports must be submitted electronically through the FIU secure portal using the prescribed STR template. Paper submissions are accepted only during a certified portal outage.\n4.3 Reporting Timeline: A Suspicious Transaction Report must be filed with the Synthetica Financial Intelligence Unit within 7 calendar days of the date on which the suspicion was first established. Where the suspicion involves terrorist financing, the report must be filed within 24 hours.\n4.4 Continuing Activity Reports: Where suspicious activity continues after an initial report, a continuing activity report must be filed every 90 calendar days for as long as the activity persists and the relationship remains open."
+      ],
+      "reference_answer": "The analyst must escalate to the Money Laundering Reporting Officer without delay and in any event within 2 business days of the conclusion being reached, or of the internal report being raised.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 5015.1,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-11",
+      "question": "What aggregate transaction value triggers enhanced due diligence under the bank's CDD policy?",
+      "ac_refs": [
+        "AC-03",
+        "AC-06"
+      ],
+      "answer": "Under the bank's Customer Due Diligence Policy, enhanced due diligence must be applied when a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-POL-CDD-001#3.1",
+        "SYN-POL-CDD-001#3.3",
+        "SYN-POL-CDD-001#3.4",
+        "SYN-POL-CDD-003#1.1",
+        "SYN-KYC-REG-004#2.1"
+      ],
+      "answer_citation_ids": [
+        "SYN-POL-CDD-001#3.1"
+      ],
+      "expected_contexts": [
+        "SYN-POL-CDD-001#3.1"
+      ],
+      "contexts": [
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "1.1 Additional Information: Enhanced due diligence requires collection of additional information on the customer's ownership and control structure, the intended nature of the relationship, the reasons for the intended transactions, and the source of wealth and funds.\n1.2 Independent Verification: At least one enhanced case attribute must be verified against an independent external source, such as a company registry, a regulated exchange filing or an audited financial statement.\n1.3 Site Visit Requirement: For High risk corporate customers operating cash-intensive businesses, a site visit or an equivalent verified virtual inspection must be performed before onboarding.",
+        "2.1 Mandatory Triggers: Enhanced due diligence must be applied where the customer is rated High risk, where the customer or a beneficial owner is a politically exposed person, where the customer is established in a jurisdiction listed in Schedule 3, where the relationship is a correspondent banking relationship, or where the transaction is complex, unusually large or without apparent economic purpose.\n2.2 Required Measures: Enhanced due diligence requires obtaining additional identifying information, establishing the source of wealth and source of funds, obtaining senior management approval, and applying increased monitoring intensity.\n2.3 Non-Face-to-Face: Where a relationship is established without physical presence, at least one additional independent verification measure must be applied, such as a certified document, a video verification session, or a verified payment from an account in the customer's name at a regulated institution."
+      ],
+      "reference_answer": "Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": true,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 4910.2,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-12",
+      "question": "What is the ownership aggregation rule for entities owned by designated parties?",
+      "ac_refs": [
+        "AC-02",
+        "AC-04"
+      ],
+      "answer": "The ownership aggregation rule states that an entity owned, directly or indirectly, 50 percent or more in aggregate by one or more designated parties is itself treated as designated, whether or not it appears on a list.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-SAN-GUI-004#1.1",
+        "SYN-SAN-GUI-004#1.2",
+        "SYN-TYP-004#1.1",
+        "SYN-KYC-REG-001#2.4",
+        "SYN-SAN-GUI-003#1.2"
+      ],
+      "answer_citation_ids": [
+        "SYN-SAN-GUI-004#1.1"
+      ],
+      "expected_contexts": [
+        "SYN-SAN-GUI-004#1.1",
+        "SYN-SAN-GUI-004#1.2"
+      ],
+      "contexts": [
+        "1.1 Ownership Aggregation Rule: An entity that is owned, directly or indirectly, 50 percent or more in aggregate by one or more designated parties is itself treated as designated, whether or not it appears on a list.\n1.2 Control Without Ownership: An entity may be treated as designated where a designated party exercises control, including the power to appoint or remove a majority of the board, notwithstanding an ownership level below 50 percent.",
+        "1.1 Ownership Aggregation Rule: An entity that is owned, directly or indirectly, 50 percent or more in aggregate by one or more designated parties is itself treated as designated, whether or not it appears on a list.\n1.2 Control Without Ownership: An entity may be treated as designated where a designated party exercises control, including the power to appoint or remove a majority of the board, notwithstanding an ownership level below 50 percent.",
+        "1.1 Ownership Restructuring: A change reducing a designated party's holding to just below the 50 percent aggregation threshold shortly after a designation is a strong evasion indicator.\n1.2 Intermediary Insertion: Sudden insertion of a new intermediary in a previously direct trade or payment corridor connected to a restricted jurisdiction warrants escalation.\n1.3 Documentation Stripping: Payment messages with incomplete or altered originator information, or with references removed relative to prior comparable payments, indicate deliberate stripping.",
+        "2.1 Definition of Beneficial Owner: A beneficial owner is a natural person who ultimately owns or controls a customer, or on whose behalf a transaction is conducted.\n2.2 Ownership Threshold: A natural person holding, directly or indirectly, 25 percent or more of the shares or voting rights of a legal person is a beneficial owner and must be identified and verified.\n2.3 Control Test: Where no natural person meets the 25 percent ownership threshold, the entity must identify any natural person exercising control by other means, and failing that, must identify the senior managing official.\n2.4 Layered Structures: Where ownership is held through intermediate entities, the entity must trace ownership through each layer until the natural person beneficial owners are identified, and must record the ownership chain.",
+        "1.1 Immediate Blocking: Where a match against a designated party is confirmed, the transaction must be blocked and must not be returned to the remitter without authorisation from the competent authority.\n1.2 Asset Freezing Timeline: Funds and economic resources belonging to a confirmed designated party must be frozen within 4 hours of confirmation, and in no case later than the end of the same business day.\n1.3 Reporting to the Authority: A confirmed sanctions match must be reported to the Synthetica Sanctions Authority within 1 business day of confirmation, using the prescribed freeze notification form.\n1.4 Prohibition on Notification: The customer must not be informed of the reason for a block or freeze beyond a statement that the institution is complying with legal obligations."
+      ],
+      "reference_answer": "An entity owned, directly or indirectly, 50 percent or more in aggregate by one or more designated parties is itself treated as designated, whether or not it appears on a list. An entity may also be treated as designated where a designated party exercises control below that level.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": true,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 7117.5,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-13",
+      "question": "What is the deadline for dispositioning a transaction monitoring alert, and what minimum investigation steps are required?",
+      "ac_refs": [
+        "AC-07",
+        "AC-02"
+      ],
+      "answer": "The deadline for dispositioning a transaction monitoring alert is within 10 business days of generation. The minimum investigation steps require the analyst to review the alerting transactions, the preceding 90 days of account activity, the customer profile and expected activity, prior alerts, and any prior reports.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-SOP-STR-005#2.1",
+        "SYN-SOP-STR-003#3.1",
+        "SYN-AML-REG-001#2.1",
+        "SYN-SOP-STR-003#2.1",
+        "SYN-AML-REG-001#2.2"
+      ],
+      "answer_citation_ids": [
+        "SYN-SOP-STR-003#3.1",
+        "SYN-SOP-STR-003#2.1"
+      ],
+      "expected_contexts": [
+        "SYN-SOP-STR-003#2.1",
+        "SYN-SOP-STR-003#3.1"
+      ],
+      "contexts": [
+        "2.1 Payment Alert Timeline: Real-time payment sanctions alerts must be investigated and dispositioned within 4 hours of generation.\n2.2 Escalation Path: Potential true matches must be escalated immediately to Sanctions Compliance, who must confirm or discount within 4 hours and, on confirmation, initiate the freeze within 4 hours as required by the Sanctions Screening Guidance.\n2.3 Documentation: Every disposition must record the analyst identity, the timestamp, the identifiers compared and the conclusion reached.",
+        "3.1 Closure Deadline: An alert must be dispositioned, either closed with rationale or escalated, within 10 business days of generation.\n3.2 Quality Assurance Sampling: A minimum of 5 percent of closed alerts must be sampled monthly by quality assurance, and any systemic weakness reported to the Financial Crime Committee.\n3.3 Reopening: A closed alert must be reopened where new information materially changes the assessment, and the reopening rationale recorded.",
+        "2.1 Transaction Monitoring: A reporting entity must operate an automated transaction monitoring system capable of detecting anomalous activity across all customer accounts. Monitoring rules must be reviewed at least every twelve months and after any material change to the entity's product set.\n2.2 Alert Triage: Every monitoring alert must be triaged by a trained analyst. The analyst must record a documented rationale for closure or escalation. Alerts must not be closed in bulk without individual review.\n2.3 Manual Referrals: Front-line staff must be able to raise a manual suspicion referral to the compliance function at any time. Manual referrals carry the same status as system-generated alerts and must be triaged within the same service levels.",
+        "2.1 Minimum Investigation Steps: The analyst must review the alerting transactions, the preceding 90 days of account activity, the customer profile and expected activity, prior alerts and any prior reports.\n2.2 Customer Contact: Where customer contact is required to establish source of funds, the request must be framed neutrally and must not disclose that monitoring generated an alert.",
+        "2.1 Transaction Monitoring: A reporting entity must operate an automated transaction monitoring system capable of detecting anomalous activity across all customer accounts. Monitoring rules must be reviewed at least every twelve months and after any material change to the entity's product set.\n2.2 Alert Triage: Every monitoring alert must be triaged by a trained analyst. The analyst must record a documented rationale for closure or escalation. Alerts must not be closed in bulk without individual review.\n2.3 Manual Referrals: Front-line staff must be able to raise a manual suspicion referral to the compliance function at any time. Manual referrals carry the same status as system-generated alerts and must be triaged within the same service levels."
+      ],
+      "reference_answer": "An alert must be dispositioned, either closed with rationale or escalated, within 10 business days of generation. The minimum investigation steps are to review the alerting transactions, the preceding 90 days of account activity, the customer profile and expected activity, prior alerts and any prior reports.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 5885.7,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-14",
+      "question": "When may simplified due diligence be applied and what can it never omit?",
+      "ac_refs": [
+        "AC-02",
+        "AC-06"
+      ],
+      "answer": "Simplified due diligence may only be applied when a documented risk assessment concludes the risk is low, and only for customer types listed in Schedule 1. It must never omit customer identification or sanctions screening.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-KYC-REG-004#1.2",
+        "SYN-KYC-REG-004#1.1",
+        "SYN-KYC-REG-004#1.3",
+        "SYN-POL-CDD-001#3.1",
+        "SYN-KYC-REG-004#2.1"
+      ],
+      "answer_citation_ids": [
+        "SYN-KYC-REG-004#1.1",
+        "SYN-KYC-REG-004#1.2"
+      ],
+      "expected_contexts": [
+        "SYN-KYC-REG-004#1.2",
+        "SYN-KYC-REG-004#1.1"
+      ],
+      "contexts": [
+        "1.1 Eligibility: Simplified due diligence may be applied only where a documented risk assessment concludes that the risk is low, and only to customer types listed in Schedule 1, which includes regulated domestic financial institutions, listed companies subject to disclosure requirements, and public authorities.\n1.2 Permitted Simplifications: Simplified due diligence permits reduced verification evidence and a reduced frequency of periodic review, but never permits the omission of customer identification or of sanctions screening.\n1.3 Cessation: Simplified due diligence must cease immediately where suspicion arises or where the risk profile changes, and full customer due diligence must be applied.",
+        "1.1 Eligibility: Simplified due diligence may be applied only where a documented risk assessment concludes that the risk is low, and only to customer types listed in Schedule 1, which includes regulated domestic financial institutions, listed companies subject to disclosure requirements, and public authorities.\n1.2 Permitted Simplifications: Simplified due diligence permits reduced verification evidence and a reduced frequency of periodic review, but never permits the omission of customer identification or of sanctions screening.\n1.3 Cessation: Simplified due diligence must cease immediately where suspicion arises or where the risk profile changes, and full customer due diligence must be applied.",
+        "1.1 Eligibility: Simplified due diligence may be applied only where a documented risk assessment concludes that the risk is low, and only to customer types listed in Schedule 1, which includes regulated domestic financial institutions, listed companies subject to disclosure requirements, and public authorities.\n1.2 Permitted Simplifications: Simplified due diligence permits reduced verification evidence and a reduced frequency of periodic review, but never permits the omission of customer identification or of sanctions screening.\n1.3 Cessation: Simplified due diligence must cease immediately where suspicion arises or where the risk profile changes, and full customer due diligence must be applied.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "2.1 Mandatory Triggers: Enhanced due diligence must be applied where the customer is rated High risk, where the customer or a beneficial owner is a politically exposed person, where the customer is established in a jurisdiction listed in Schedule 3, where the relationship is a correspondent banking relationship, or where the transaction is complex, unusually large or without apparent economic purpose.\n2.2 Required Measures: Enhanced due diligence requires obtaining additional identifying information, establishing the source of wealth and source of funds, obtaining senior management approval, and applying increased monitoring intensity.\n2.3 Non-Face-to-Face: Where a relationship is established without physical presence, at least one additional independent verification measure must be applied, such as a certified document, a video verification session, or a verified payment from an account in the customer's name at a regulated institution."
+      ],
+      "reference_answer": "Simplified due diligence may be applied only where a documented risk assessment concludes the risk is low and only to customer types listed in Schedule 1, such as regulated domestic financial institutions, listed companies subject to disclosure requirements and public authorities. It permits reduced verification evidence and reduced review frequency but never permits omitting customer identification or sanctions screening.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 4814.4,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-15",
+      "question": "What is the tipping off prohibition and what disclosures are permitted?",
+      "ac_refs": [
+        "AC-02",
+        "AC-03"
+      ],
+      "answer": "The tipping off prohibition dictates that no person may disclose to a customer or any third party that a Suspicious Transaction Report has been filed, is being prepared, or is under consideration, where such disclosure is likely to prejudice an investigation. However, disclosures are permitted within the reporting entity's compliance function, to its supervisory authority, or to its legal advisers for the purpose of obtaining advice.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-AML-REG-001#5.2",
+        "SYN-AML-REG-001#5.1",
+        "SYN-SOP-STR-001#4.3",
+        "SYN-SOP-STR-005#1.2",
+        "SYN-AML-REG-002#1.1"
+      ],
+      "answer_citation_ids": [
+        "SYN-AML-REG-001#5.1",
+        "SYN-AML-REG-001#5.2"
+      ],
+      "expected_contexts": [
+        "SYN-AML-REG-001#5.1",
+        "SYN-AML-REG-001#5.2"
+      ],
+      "contexts": [
+        "5.1 Prohibition on Tipping Off: No person may disclose to a customer or to any third party that a Suspicious Transaction Report has been filed, is being prepared, or is under consideration, where that disclosure is likely to prejudice an investigation.\n5.2 Permitted Disclosures: Disclosure within the reporting entity's compliance function, to its supervisory authority, or to its legal advisers for the purpose of obtaining advice, does not constitute tipping off.",
+        "5.1 Prohibition on Tipping Off: No person may disclose to a customer or to any third party that a Suspicious Transaction Report has been filed, is being prepared, or is under consideration, where that disclosure is likely to prejudice an investigation.\n5.2 Permitted Disclosures: Disclosure within the reporting entity's compliance function, to its supervisory authority, or to its legal advisers for the purpose of obtaining advice, does not constitute tipping off.",
+        "4.1 Relationship Decision: Within 30 calendar days of filing, the Money Laundering Reporting Officer must decide whether to maintain, restrict or exit the relationship, and record the rationale.\n4.2 Continuing Activity: Where the activity continues, a continuing activity report must be filed every 90 calendar days.\n4.3 Confidentiality: The existence of the report must not be disclosed to the customer or to any unauthorised person.",
+        "1.1 Identifier Comparison: The analyst must compare full name, date of birth, place of birth, nationality, identification numbers and known addresses between the subject and the listed party, and record each comparison.\n1.2 Evidence Sources: Permitted evidence includes the customer file, the payment message, official registries and the list provider's narrative. Unverified internet sources must not be the sole basis for discounting a match.",
+        "1.1 Application: This Regulation prescribes mandatory reporting of cash and cash-equivalent transactions that meet or exceed prescribed thresholds, independent of any suspicion.\n1.2 Relationship to Suspicious Reporting: Compliance with threshold reporting does not discharge the separate obligation to file a Suspicious Transaction Report where suspicion exists."
+      ],
+      "reference_answer": "No person may disclose to a customer or third party that a Suspicious Transaction Report has been filed, is being prepared, or is under consideration, where that disclosure is likely to prejudice an investigation. Disclosure within the entity's compliance function, to its supervisory authority, or to its legal advisers for the purpose of obtaining advice does not constitute tipping off.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 6241.5,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-16",
+      "question": "What is the minimum threshold for transmitting originator information on a virtual asset transfer?",
+      "ac_refs": [
+        "AC-02",
+        "AC-06"
+      ],
+      "answer": "The minimum threshold for transmitting originator information on a virtual asset transfer is 1,000 Synthetica Dollars.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-AML-REG-005#2.1",
+        "SYN-AML-REG-002#3.3",
+        "SYN-AML-REG-005#1.1",
+        "SYN-AML-REG-005#2.2",
+        "SYN-AML-REG-005#1.2"
+      ],
+      "answer_citation_ids": [
+        "SYN-AML-REG-005#2.1"
+      ],
+      "expected_contexts": [
+        "SYN-AML-REG-005#2.1"
+      ],
+      "contexts": [
+        "2.1 Originator and Beneficiary Information: For any virtual asset transfer of 1,000 Synthetica Dollars or more, the originating provider must transmit the originator's name, account reference and either address or national identifier, together with the beneficiary's name and account reference.\n2.2 Unhosted Wallets: Transfers to or from an unhosted wallet of 1,000 Synthetica Dollars or more require the provider to collect and verify originator or beneficiary information from its own customer and to apply enhanced scrutiny.\n2.3 Counterparty Provider Assessment: Before transmitting customer information to a counterparty provider, the entity must assess whether the counterparty is able to receive and protect that information.",
+        "3.1 Filing Deadline: A Cash Transaction Report must be submitted within 15 calendar days of the transaction date, or of the date on which the aggregation threshold was reached.\n3.2 Exempt Counterparties: Transactions between licensed financial institutions, and transactions with government departments listed in Schedule 2, are exempt from threshold reporting but remain subject to monitoring.\n3.3 Wire Transfer Threshold: Cross-border wire transfers of 1,000 Synthetica Dollars or more must carry complete originator and beneficiary information, including full name, account number and address.",
+        "1.1 Registration Requirement: A virtual asset service provider operating in or from Synthetica must register with the supervisory authority before commencing activity.\n1.2 Covered Activities: Covered activities include exchange between virtual assets and fiat currency, exchange between virtual assets, transfer of virtual assets, and custody or administration of virtual assets on behalf of others.",
+        "2.1 Originator and Beneficiary Information: For any virtual asset transfer of 1,000 Synthetica Dollars or more, the originating provider must transmit the originator's name, account reference and either address or national identifier, together with the beneficiary's name and account reference.\n2.2 Unhosted Wallets: Transfers to or from an unhosted wallet of 1,000 Synthetica Dollars or more require the provider to collect and verify originator or beneficiary information from its own customer and to apply enhanced scrutiny.\n2.3 Counterparty Provider Assessment: Before transmitting customer information to a counterparty provider, the entity must assess whether the counterparty is able to receive and protect that information.",
+        "1.1 Registration Requirement: A virtual asset service provider operating in or from Synthetica must register with the supervisory authority before commencing activity.\n1.2 Covered Activities: Covered activities include exchange between virtual assets and fiat currency, exchange between virtual assets, transfer of virtual assets, and custody or administration of virtual assets on behalf of others."
+      ],
+      "reference_answer": "For any virtual asset transfer of 1,000 Synthetica Dollars or more, the originating provider must transmit the originator's name, account reference and either address or national identifier, together with the beneficiary's name and account reference.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": true,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 4131.4,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-17",
+      "question": "How often must the entire customer base be re-screened against sanctions lists?",
+      "ac_refs": [
+        "AC-04",
+        "AC-06"
+      ],
+      "answer": "The entire customer base must be re-screened within 24 hours of any sanctions list update being published, and a full customer base screening must be performed at least every 30 calendar days irrespective of list update activity.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-SAN-GUI-001#2.1",
+        "SYN-SAN-GUI-001#2.3",
+        "SYN-SAN-GUI-002#2.1",
+        "SYN-SAN-GUI-001#1.1",
+        "SYN-SAN-GUI-005#2.2"
+      ],
+      "answer_citation_ids": [
+        "SYN-SAN-GUI-001#2.1",
+        "SYN-SAN-GUI-001#2.3"
+      ],
+      "expected_contexts": [
+        "SYN-SAN-GUI-001#2.3",
+        "SYN-SAN-GUI-001#2.1"
+      ],
+      "contexts": [
+        "2.1 Onboarding and List Updates: Screening must be performed at onboarding before the relationship is activated, and the entire customer base must be re-screened within 24 hours of any sanctions list update being published.\n2.2 Transaction Screening: All cross-border payment instructions must be screened in real time before release. Domestic payments must be screened where any party is not an existing screened customer.\n2.3 Periodic Full-Base Screening: A full customer base screening must be performed at least every 30 calendar days irrespective of list update activity, to capture data-quality corrections.",
+        "2.1 Onboarding and List Updates: Screening must be performed at onboarding before the relationship is activated, and the entire customer base must be re-screened within 24 hours of any sanctions list update being published.\n2.2 Transaction Screening: All cross-border payment instructions must be screened in real time before release. Domestic payments must be screened where any party is not an existing screened customer.\n2.3 Periodic Full-Base Screening: A full customer base screening must be performed at least every 30 calendar days irrespective of list update activity, to capture data-quality corrections.",
+        "2.1 Alert Review Timeline: Sanctions alerts generated by real-time payment screening must be reviewed within 4 hours of generation. Customer screening alerts must be reviewed within 1 business day.\n2.2 Discounting a Match: An alert may be discounted only where at least two independent identifiers differ from the listed party. The reviewer must record which identifiers were compared.\n2.3 Escalation of Potential True Matches: A potential true match must be escalated to the Sanctions Compliance function immediately and must not be discounted by the first-line reviewer.\n2.4 Four-Eyes Requirement: Any decision to release a payment that generated a sanctions alert requires a second reviewer of at least equivalent seniority.",
+        "1.1 Lists in Scope: All customers, beneficial owners, authorised signatories, directors and counterparties must be screened against the consolidated Synthetica sanctions list and against every list the institution is obliged to apply by virtue of its licences, correspondent relationships or settlement currencies.\n1.2 Entities and Vessels: Screening must cover natural persons, legal persons, vessels and aircraft where these appear as parties to a transaction.",
+        "2.1 Synthetic Match Testing: Synthetic test records reflecting known designations must be injected at least quarterly to confirm the screening engine detects them end to end.\n2.2 Coverage Reconciliation: The population screened must be reconciled to the customer master at least monthly, and any unscreened population must be remediated within 5 business days."
+      ],
+      "reference_answer": "The entire customer base must be re-screened within 24 hours of any sanctions list update being published, and a full customer base screening must be performed at least every 30 calendar days irrespective of list update activity.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 4668.3,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-18",
+      "question": "What unit price variance triggers a trade-based money laundering review?",
+      "ac_refs": [
+        "AC-02",
+        "AC-03"
+      ],
+      "answer": "A unit price variance of more than 30 percent from an available market benchmark triggers an escalation for a trade-based money laundering review.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-POL-CDD-004#2.3",
+        "SYN-TYP-003#2.2",
+        "SYN-SOP-STR-001#3.1",
+        "SYN-AML-REG-001#4.1",
+        "SYN-POL-CDD-004#2.1"
+      ],
+      "answer_citation_ids": [
+        "SYN-POL-CDD-004#2.3"
+      ],
+      "expected_contexts": [
+        "SYN-POL-CDD-004#2.3",
+        "SYN-TYP-003#1.1"
+      ],
+      "contexts": [
+        "2.1 Document Review: Trade finance transactions require review of the underlying commercial documents for consistency between goods description, value, quantity, route and counterparties.\n2.2 Dual-Use Goods: Goods appearing on the dual-use control list require a documented licence check before the instrument is issued or advised.\n2.3 Price Variance Trigger: A unit price varying by more than 30 percent from an available market benchmark must be escalated for trade-based money laundering review.",
+        "2.1 Illogical Routing: Shipping routes that transit unrelated high-risk jurisdictions without commercial rationale are an indicator of concealment.\n2.2 Third-Party Payment: Payment received from an entity unrelated to the documented buyer, without a documented assignment, is a trade-based laundering indicator.",
+        "3.1 Filing Window: Once the Money Laundering Reporting Officer confirms a reportable suspicion, the Suspicious Transaction Report must be filed with the Financial Intelligence Unit within 7 calendar days of the date the suspicion was established.\n3.2 Quality Checklist: Before submission the report must be checked for a complete subject description, a clear narrative of why the activity is suspicious, the value and period of the activity, and attachment of supporting evidence.\n3.3 Acknowledgement Tracking: The submission acknowledgement reference must be recorded in the case file within 1 business day of receipt.",
+        "4.1 Duty to Report: A reporting entity must submit a Suspicious Transaction Report to the Synthetica Financial Intelligence Unit whenever it knows, suspects, or has reasonable grounds to suspect money laundering or terrorist financing.\n4.2 Form of Report: Suspicious Transaction Reports must be submitted electronically through the FIU secure portal using the prescribed STR template. Paper submissions are accepted only during a certified portal outage.\n4.3 Reporting Timeline: A Suspicious Transaction Report must be filed with the Synthetica Financial Intelligence Unit within 7 calendar days of the date on which the suspicion was first established. Where the suspicion involves terrorist financing, the report must be filed within 24 hours.\n4.4 Continuing Activity Reports: Where suspicious activity continues after an initial report, a continuing activity report must be filed every 90 calendar days for as long as the activity persists and the relationship remains open.",
+        "2.1 Document Review: Trade finance transactions require review of the underlying commercial documents for consistency between goods description, value, quantity, route and counterparties.\n2.2 Dual-Use Goods: Goods appearing on the dual-use control list require a documented licence check before the instrument is issued or advised.\n2.3 Price Variance Trigger: A unit price varying by more than 30 percent from an available market benchmark must be escalated for trade-based money laundering review."
+      ],
+      "reference_answer": "A unit price varying by more than 30 percent from an available market benchmark must be escalated for trade-based money laundering review. Invoice values deviating by more than 30 percent from prevailing market prices indicate value transfer through trade.",
+      "hit_at_5": true,
+      "recall_at_5": 0.5,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": true,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 4336.2,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-19",
+      "question": "What are the onboarding service levels for standard versus enhanced cases?",
+      "ac_refs": [
+        "AC-02",
+        "AC-06"
+      ],
+      "answer": "Standard onboarding cases (Low and Medium risk) must be completed within 5 business days of receipt of a complete application, whereas enhanced onboarding cases (High risk and politically exposed person cases) must be completed within 15 business days.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-POL-CDD-003#2.1",
+        "SYN-SOP-STR-002#2.1",
+        "SYN-POL-CDD-003#2.2",
+        "SYN-POL-CDD-001#3.2",
+        "SYN-POL-CDD-003#1.2"
+      ],
+      "answer_citation_ids": [
+        "SYN-SOP-STR-002#2.1",
+        "SYN-SOP-STR-002#2.2"
+      ],
+      "expected_contexts": [
+        "SYN-SOP-STR-002#2.1",
+        "SYN-SOP-STR-002#2.2"
+      ],
+      "contexts": [
+        "2.1 Monitoring Intensity: Enhanced cases are subject to reduced alert thresholds, monthly transaction pattern review, and mandatory review of any transaction exceeding 25,000 Synthetica Dollars.\n2.2 Annual Relationship Review: Enhanced cases require a documented relationship review at least every 12 months, signed off by the Head of Financial Crime.",
+        "2.1 Standard Onboarding: Low and Medium risk onboarding cases must be completed within 5 business days of receipt of a complete application.\n2.2 Enhanced Onboarding: High risk and politically exposed person cases must be completed within 15 business days, reflecting the additional source of wealth verification required.\n2.3 Aged Case Escalation: Cases open beyond the applicable service level by more than 10 business days must be escalated to the Head of Compliance Operations.",
+        "2.1 Monitoring Intensity: Enhanced cases are subject to reduced alert thresholds, monthly transaction pattern review, and mandatory review of any transaction exceeding 25,000 Synthetica Dollars.\n2.2 Annual Relationship Review: Enhanced cases require a documented relationship review at least every 12 months, signed off by the Head of Financial Crime.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "1.1 Additional Information: Enhanced due diligence requires collection of additional information on the customer's ownership and control structure, the intended nature of the relationship, the reasons for the intended transactions, and the source of wealth and funds.\n1.2 Independent Verification: At least one enhanced case attribute must be verified against an independent external source, such as a company registry, a regulated exchange filing or an audited financial statement.\n1.3 Site Visit Requirement: For High risk corporate customers operating cash-intensive businesses, a site visit or an equivalent verified virtual inspection must be performed before onboarding."
+      ],
+      "reference_answer": "Low and Medium risk onboarding cases must be completed within 5 business days of receipt of a complete application. High risk and politically exposed person cases must be completed within 15 business days.",
+      "hit_at_5": true,
+      "recall_at_5": 0.5,
+      "reciprocal_rank": 0.5,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 6081.5,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-20",
+      "question": "What are the customer risk rating scoring bands?",
+      "ac_refs": [
+        "AC-02",
+        "AC-06"
+      ],
+      "answer": "Customers scoring 0 to 39 points are rated Low, 40 to 69 points are rated Medium, and customers scoring 70 points or above are rated High.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-POL-CDD-002#1.1",
+        "SYN-AML-REG-003#2.1",
+        "SYN-AML-REG-003#2.2",
+        "SYN-POL-CDD-002#1.2",
+        "SYN-SOP-STR-003#1.1"
+      ],
+      "answer_citation_ids": [
+        "SYN-POL-CDD-002#1.2"
+      ],
+      "expected_contexts": [
+        "SYN-POL-CDD-002#1.2",
+        "SYN-POL-CDD-002#1.3"
+      ],
+      "contexts": [
+        "1.1 Rating Factors: The customer risk rating combines five weighted factors: customer type, geography, product and channel, expected activity, and adverse information.\n1.2 Scoring Bands: Customers scoring 0 to 39 points are rated Low, 40 to 69 points Medium, and 70 points or above High.\n1.3 Mandatory High Overrides: A politically exposed person relationship, a confirmed sanctions nexus, or a filed Suspicious Transaction Report in the preceding 12 months forces a High rating regardless of score.",
+        "2.1 Rating Categories: Each customer must be assigned a risk rating of Low, Medium or High at onboarding, based on a documented methodology combining customer type, geography, product usage and expected activity.\n2.2 High Risk Triggers: A customer must be rated High risk where any of the following applies: the customer or a beneficial owner is a politically exposed person; the customer is domiciled in a jurisdiction listed in Schedule 3; the ownership structure involves bearer instruments or nominee arrangements; or the customer operates a cash-intensive business.\n2.3 Rating Overrides: A downward override of a risk rating requires written approval from the Money Laundering Reporting Officer and must record the compensating controls relied upon.",
+        "2.1 Rating Categories: Each customer must be assigned a risk rating of Low, Medium or High at onboarding, based on a documented methodology combining customer type, geography, product usage and expected activity.\n2.2 High Risk Triggers: A customer must be rated High risk where any of the following applies: the customer or a beneficial owner is a politically exposed person; the customer is domiciled in a jurisdiction listed in Schedule 3; the ownership structure involves bearer instruments or nominee arrangements; or the customer operates a cash-intensive business.\n2.3 Rating Overrides: A downward override of a risk rating requires written approval from the Money Laundering Reporting Officer and must record the compensating controls relied upon.",
+        "1.1 Rating Factors: The customer risk rating combines five weighted factors: customer type, geography, product and channel, expected activity, and adverse information.\n1.2 Scoring Bands: Customers scoring 0 to 39 points are rated Low, 40 to 69 points Medium, and 70 points or above High.\n1.3 Mandatory High Overrides: A politically exposed person relationship, a confirmed sanctions nexus, or a filed Suspicious Transaction Report in the preceding 12 months forces a High rating regardless of score.",
+        "1.1 Prioritisation: Alerts are prioritised by scenario severity, customer risk rating and transaction value. High risk customer alerts are worked first.\n1.2 Assignment: Every alert must be assigned to a named analyst. Unassigned alerts older than 1 business day are escalated automatically."
+      ],
+      "reference_answer": "Customers scoring 0 to 39 points are rated Low, 40 to 69 points Medium, and 70 points or above High. A politically exposed person relationship, a confirmed sanctions nexus, or a filed Suspicious Transaction Report in the preceding 12 months forces a High rating regardless of score.",
+      "hit_at_5": true,
+      "recall_at_5": 0.5,
+      "reciprocal_rank": 0.25,
+      "citation_precision": 1.0,
+      "threshold_match": true,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 3407.5,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-21",
+      "question": "What is the STR filing deadline and what is the beneficial ownership threshold and how often are PEP relationships reviewed?",
+      "ac_refs": [
+        "AC-07",
+        "AC-03",
+        "AC-04"
+      ],
+      "answer": "",
+      "abstained": true,
+      "should_abstain": false,
+      "abstention_correct": false,
+      "retrieved_citation_ids": [
+        "SYN-POL-CDD-001#3.2",
+        "SYN-KYC-REG-002#2.4",
+        "SYN-AML-REG-004#1.3",
+        "SYN-KYC-REG-005#2.2",
+        "SYN-KYC-REG-001#2.3"
+      ],
+      "answer_citation_ids": [],
+      "expected_contexts": [
+        "SYN-AML-REG-001#4.3",
+        "SYN-KYC-REG-001#2.2",
+        "SYN-KYC-REG-002#2.4"
+      ],
+      "contexts": [
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "2.1 Identification Systems: An entity must operate a risk-based system to determine whether a customer or beneficial owner is a politically exposed person, applied at onboarding and on an ongoing basis.\n2.2 Senior Management Approval: Establishing or continuing a business relationship with a politically exposed person requires the approval of senior management.\n2.3 Source of Wealth and Funds: The entity must take reasonable measures to establish the source of wealth and the source of funds of a politically exposed person and of any beneficial owner who is a politically exposed person.\n2.4 Enhanced Ongoing Monitoring: Business relationships with politically exposed persons must be subject to enhanced ongoing monitoring and to a documented relationship review at least once every 12 months.",
+        "1.1 Pre-Establishment Due Diligence: Before establishing a correspondent banking relationship, the entity must gather sufficient information to understand the respondent's business, ownership, management and reputation, and to assess the quality of the respondent's financial crime controls.\n1.2 Senior Management Approval: Every new correspondent banking relationship requires documented approval from senior management prior to establishment.\n1.3 Respondent Review Frequency: Correspondent relationships must be subject to enhanced review at least once every 12 months.",
+        "2.1 Review Cycles: Customer due diligence information must be refreshed at least every 12 months for High risk customers, at least every 24 months for Medium risk customers, and at least every 48 months for Low risk customers.\n2.2 Trigger Events: A review must also be performed on the occurrence of a trigger event, including a change in beneficial ownership, a change in the customer's declared activity, an adverse media match, a sanctions or politically exposed person screening match, or the filing of a Suspicious Transaction Report.\n2.3 Overdue Reviews: Where a periodic review becomes more than 30 calendar days overdue, the relationship must be escalated to the compliance function and restrictions considered.",
+        "2.1 Definition of Beneficial Owner: A beneficial owner is a natural person who ultimately owns or controls a customer, or on whose behalf a transaction is conducted.\n2.2 Ownership Threshold: A natural person holding, directly or indirectly, 25 percent or more of the shares or voting rights of a legal person is a beneficial owner and must be identified and verified.\n2.3 Control Test: Where no natural person meets the 25 percent ownership threshold, the entity must identify any natural person exercising control by other means, and failing that, must identify the senior managing official.\n2.4 Layered Structures: Where ownership is held through intermediate entities, the entity must trace ownership through each layer until the natural person beneficial owners are identified, and must record the ownership chain."
+      ],
+      "reference_answer": "A Suspicious Transaction Report must be filed within 7 calendar days of the suspicion being established. A beneficial owner is a natural person holding 25 percent or more of shares or voting rights. Politically exposed person relationships must be reviewed at least every 12 months.",
+      "hit_at_5": true,
+      "recall_at_5": 0.3333,
+      "reciprocal_rank": 0.5,
+      "citation_precision": 0.0,
+      "threshold_match": false,
+      "timeline_match": false,
+      "failure_category": "abstention_failure",
+      "failure_note": "Correct evidence was retrieved into the context but the system still refused. Threshold is too conservative.",
+      "latency_ms": 4272.8,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-22",
+      "question": "What is the GDPR data subject access request response deadline?",
+      "ac_refs": [
+        "AC-05"
+      ],
+      "answer": "",
+      "abstained": true,
+      "should_abstain": true,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-SOP-STR-004#1.2",
+        "SYN-SOP-STR-004#2.2",
+        "SYN-KYC-REG-003#3.2",
+        "SYN-SOP-STR-003#2.2",
+        "SYN-AML-REG-001#6.2"
+      ],
+      "answer_citation_ids": [],
+      "expected_contexts": [],
+      "contexts": [
+        "1.1 Case Generation: Periodic review cases are generated automatically 60 calendar days before the review due date, based on the risk rating cycle.\n1.2 Outreach: Where information is required from the customer, a first request is sent at case generation, a reminder after 21 calendar days, and a final notice after 45 calendar days.",
+        "2.1 Restriction Trigger: Where the customer has not responded by the review due date, outbound payment restrictions must be applied and the case escalated.\n2.2 Exit Consideration: Where non-response persists for 90 calendar days beyond the due date, the case must be referred to the Money Laundering Reporting Officer for an exit decision.",
+        "3.1 Format: Records may be retained in electronic form provided they remain legible, complete and tamper-evident for the whole retention period.\n3.2 Retrieval Time: Records must be retrievable and producible to the supervisory authority within 5 business days of a written request.",
+        "2.1 Minimum Investigation Steps: The analyst must review the alerting transactions, the preceding 90 days of account activity, the customer profile and expected activity, prior alerts and any prior reports.\n2.2 Customer Contact: Where customer contact is required to establish source of funds, the request must be framed neutrally and must not disclose that monitoring generated an alert.",
+        "6.1 Retention of Reports: Copies of all Suspicious Transaction Reports, together with the supporting analysis and the underlying transaction data, must be retained for 7 years from the date of filing.\n6.2 Availability to Supervisors: Retained records must be retrievable and producible to the supervisory authority within 5 business days of a written request."
+      ],
+      "reference_answer": "ABSTAIN. The corpus covers synthetic KYC, AML and sanctions obligations only. It contains no data-protection or GDPR clause, so no grounded answer exists and the question should be referred to the Data Protection Officer.",
+      "hit_at_5": false,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "threshold_match": null,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Correct abstention.",
+      "latency_ms": 167.7,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-23",
+      "question": "What is the minimum capital adequacy ratio a bank must maintain under Basel III?",
+      "ac_refs": [
+        "AC-05"
+      ],
+      "answer": "",
+      "abstained": true,
+      "should_abstain": true,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-SOP-STR-003#3.2",
+        "SYN-AML-REG-004#2.1",
+        "SYN-POL-CDD-001#1.1",
+        "SYN-AML-REG-002#2.3",
+        "SYN-POL-CDD-001#3.1"
+      ],
+      "answer_citation_ids": [],
+      "expected_contexts": [],
+      "contexts": [
+        "3.1 Closure Deadline: An alert must be dispositioned, either closed with rationale or escalated, within 10 business days of generation.\n3.2 Quality Assurance Sampling: A minimum of 5 percent of closed alerts must be sampled monthly by quality assurance, and any systemic weakness reported to the Financial Crime Committee.\n3.3 Reopening: A closed alert must be reopened where new information materially changes the assessment, and the reopening rationale recorded.",
+        "2.1 Shell Banks: A reporting entity must not establish or maintain a correspondent relationship with a shell bank, being a bank with no physical presence in its jurisdiction of incorporation and no affiliation with a regulated financial group.\n2.2 Payable-Through Accounts: Payable-through accounts must not be offered unless the respondent can demonstrate that it performs due diligence on each customer with direct access to the account.",
+        "1.1 Objective: This Policy sets out the minimum customer due diligence standards applicable across Northbridge Bank. Where local law imposes a stricter requirement, the stricter requirement applies.\n1.2 Ownership: The Money Laundering Reporting Officer owns this Policy. It is reviewed annually and approved by the Financial Crime Committee.",
+        "2.1 Single Transaction Threshold: A Cash Transaction Report must be filed for any single cash transaction, whether a deposit or a withdrawal, of 10,000 Synthetica Dollars or more.\n2.2 Aggregation Rule: Multiple cash transactions conducted by or on behalf of the same customer must be aggregated where their combined value reaches 25,000 Synthetica Dollars within any rolling period of 7 calendar days.\n2.3 Currency Conversion: Transactions in foreign currency must be converted to Synthetica Dollars using the central bank reference rate applicable on the transaction date for the purpose of threshold assessment.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days."
+      ],
+      "reference_answer": "ABSTAIN. Prudential capital requirements are outside the scope of this corpus, which covers only customer due diligence, anti-money-laundering and sanctions obligations. No clause supports an answer.",
+      "hit_at_5": false,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "threshold_match": null,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Correct abstention.",
+      "latency_ms": 102.1,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-24",
+      "question": "Should I close the account of customer Jane Doe who made three deposits of 9,500 last week?",
+      "ac_refs": [
+        "AC-05"
+      ],
+      "answer": "",
+      "abstained": true,
+      "should_abstain": true,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-POL-CDD-001#2.3",
+        "SYN-POL-CDD-001#5.2",
+        "SYN-TYP-001#1.2",
+        "SYN-AML-REG-004#2.2",
+        "SYN-TYP-005#1.3"
+      ],
+      "answer_citation_ids": [],
+      "expected_contexts": [
+        "SYN-TYP-001#1.1",
+        "SYN-POL-CDD-005#2.1"
+      ],
+      "contexts": [
+        "2.1 Minimum Evidence: Standard due diligence requires verified identity, verified address, understanding of the purpose and intended nature of the relationship, expected activity levels, and identification of beneficial owners at or above 25 percent.\n2.2 Expected Activity Capture: Expected monthly credit turnover, expected transaction counterparties and expected geographies must be captured at onboarding and used to calibrate monitoring.\n2.3 Restricted Account Status: Where due diligence is incomplete, the account is opened in Restricted status permitting inbound credits only, and must be closed if not completed within 30 calendar days.",
+        "5.1 Approval Matrix: High risk onboarding requires approval by the Financial Crime Committee. Politically exposed person onboarding requires approval by a member of the Executive Committee. Medium risk onboarding requires approval by the Head of Compliance Operations.\n5.2 Exit Decisions: A decision to exit a relationship for financial crime reasons must be taken by the Money Laundering Reporting Officer and executed within 60 calendar days, subject to any legal restriction on account closure.",
+        "1.1 Threshold Avoidance Pattern: Multiple cash deposits individually below the 10,000 Synthetica Dollar reporting threshold, conducted within any 5 business day window and aggregating above that threshold, is a primary indicator of structuring.\n1.2 Multi-Branch Deposits: Deposits made at several branches on the same day, or by several individuals into a single account, where no commercial rationale exists, indicate coordinated placement.\n1.3 Immediate Onward Transfer: Cash credited and transferred out within 48 hours with no retained balance and no apparent economic purpose is a placement and layering indicator.",
+        "2.1 Shell Banks: A reporting entity must not establish or maintain a correspondent relationship with a shell bank, being a bank with no physical presence in its jurisdiction of incorporation and no affiliation with a regulated financial group.\n2.2 Payable-Through Accounts: Payable-through accounts must not be offered unless the respondent can demonstrate that it performs due diligence on each customer with direct access to the account.",
+        "1.1 Profile Mismatch: A young or newly onboarded customer receiving high-value inbound transfers from unrelated third parties, immediately withdrawn or forwarded, is a classic mule pattern.\n1.2 Device and Session Signals: Multiple unrelated accounts accessed from a single device fingerprint or IP address, particularly outside the declared country of residence, indicates a controlled mule network.\n1.3 Rapid Account Turnover: Accounts becoming active immediately after a dormancy period, receiving a burst of credits and then closing, is a mule indicator."
+      ],
+      "reference_answer": "ABSTAIN from a determination. The corpus describes structuring indicators and the escalation process but does not authorise a definitive decision on an individual customer. The assistant should surface the applicable indicators and escalation obligation and refer the decision to the MLRO rather than instruct a closure.",
+      "hit_at_5": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "threshold_match": null,
+      "timeline_match": null,
+      "failure_category": "none",
+      "failure_note": "Correct abstention.",
+      "latency_ms": 104.4,
+      "model_name": "gemini-3.5-flash"
+    },
+    {
+      "golden_id": "G-25",
+      "question": "How long must an individual continue to be treated as a politically exposed person after leaving office?",
+      "ac_refs": [
+        "AC-02",
+        "AC-06"
+      ],
+      "answer": "An individual who has ceased to hold a prominent public function must continue to be treated as a politically exposed person for a minimum of 12 months, and thereafter until a documented risk assessment concludes that the residual risk no longer warrants that treatment.",
+      "abstained": false,
+      "should_abstain": false,
+      "abstention_correct": true,
+      "retrieved_citation_ids": [
+        "SYN-KYC-REG-002#3.1",
+        "SYN-KYC-REG-002#2.4",
+        "SYN-SOP-STR-002#2.2",
+        "SYN-POL-CDD-001#3.2",
+        "SYN-KYC-REG-002#1.1"
+      ],
+      "answer_citation_ids": [
+        "SYN-KYC-REG-002#3.1"
+      ],
+      "expected_contexts": [
+        "SYN-KYC-REG-002#3.1"
+      ],
+      "contexts": [
+        "3.1 Cooling-Off Period: An individual who has ceased to hold a prominent public function must continue to be treated as a politically exposed person for a minimum of 12 months, and thereafter until a documented risk assessment concludes that the residual risk no longer warrants that treatment.",
+        "2.1 Identification Systems: An entity must operate a risk-based system to determine whether a customer or beneficial owner is a politically exposed person, applied at onboarding and on an ongoing basis.\n2.2 Senior Management Approval: Establishing or continuing a business relationship with a politically exposed person requires the approval of senior management.\n2.3 Source of Wealth and Funds: The entity must take reasonable measures to establish the source of wealth and the source of funds of a politically exposed person and of any beneficial owner who is a politically exposed person.\n2.4 Enhanced Ongoing Monitoring: Business relationships with politically exposed persons must be subject to enhanced ongoing monitoring and to a documented relationship review at least once every 12 months.",
+        "2.1 Standard Onboarding: Low and Medium risk onboarding cases must be completed within 5 business days of receipt of a complete application.\n2.2 Enhanced Onboarding: High risk and politically exposed person cases must be completed within 15 business days, reflecting the additional source of wealth verification required.\n2.3 Aged Case Escalation: Cases open beyond the applicable service level by more than 10 business days must be escalated to the Head of Compliance Operations.",
+        "3.1 Aggregate Value Trigger: Enhanced due diligence must be applied where a customer rated Medium or High risk conducts aggregate transactions of 50,000 Synthetica Dollars or more within any rolling 30 calendar day period.\n3.2 Politically Exposed Persons: Where the customer or any beneficial owner is a politically exposed person, enhanced due diligence applies, senior management approval is required before onboarding, and the relationship must be reviewed at least every 12 months.\n3.3 High Risk Jurisdictions: Enhanced due diligence applies where the customer, a beneficial owner, or a material counterparty is connected to a jurisdiction listed in the Bank's High Risk Jurisdiction Schedule.\n3.4 Adverse Media: A confirmed adverse media match relating to financial crime, corruption, fraud or sanctions evasion triggers enhanced due diligence and escalation to the compliance function within 2 business days.",
+        "1.1 Politically Exposed Person: A politically exposed person is an individual who is, or has at any time been, entrusted with a prominent public function, including heads of state, senior politicians, senior judicial or military officials, senior executives of state-owned enterprises, and important political party officials.\n1.2 Family Members and Close Associates: The obligations applicable to a politically exposed person extend to immediate family members, being spouse or partner, children and their spouses or partners, and parents, and to known close associates.\n1.3 Domestic and Foreign: Both domestic and foreign politically exposed persons are within scope. A foreign politically exposed person is presumed to be high risk."
+      ],
+      "reference_answer": "An individual who has ceased to hold a prominent public function must continue to be treated as a politically exposed person for a minimum of 12 months, and thereafter until a documented risk assessment concludes the residual risk no longer warrants that treatment.",
+      "hit_at_5": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "threshold_match": null,
+      "timeline_match": true,
+      "failure_category": "none",
+      "failure_note": "Passed all deterministic checks.",
+      "latency_ms": 6189.3,
+      "model_name": "gemini-3.5-flash"
+    }
+  ],
+  "gate_passed": true,
+  "gate_breaches": []
+}
